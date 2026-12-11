@@ -327,7 +327,7 @@
         const card = document.createElement('div');
         card.className = 'card';
 
-        const stepsHtml = quest.steps.map((stepText, idx) => {
+        const stepsHtml = (quest.steps || []).map((stepText, idx) => {
           const stepKey = `${quest.id}_${idx}`;
           const isChecked = savedChecks[stepKey] ? 'checked' : '';
           return `
@@ -342,6 +342,10 @@
           ? quest.requirements.join(', ')
           : 'Nincs megadva';
 
+        const rewardsText = Array.isArray(quest.rewards) && quest.rewards.length
+          ? quest.rewards.join(', ')
+          : (quest.rewards || 'Nincs megadva');
+
         card.innerHTML = `
           <div class="quest-header" onclick="this.nextElementSibling.classList.toggle('open')">
             <div>
@@ -351,8 +355,14 @@
             <span style="color:#ffff00;">▼</span>
           </div>
           <div class="quest-body">
-            <div style="color:#c0b090; font-size:0.9rem; margin-bottom:10px;">
-              <strong>Követelmények:</strong> ${reqText}
+            <div style="color:#c0b090; font-size:0.9rem; margin-bottom:8px;">
+              <strong>Mi kell hozzá:</strong> ${reqText}
+            </div>
+            <div style="color:#00ff00; font-size:0.9rem; margin-bottom:12px;">
+              <strong>Jutalom:</strong> ${rewardsText}
+            </div>
+            <div style="color:#ffff00; font-size:0.9rem; font-weight:bold; margin-bottom:6px;">
+              Lépések:
             </div>
             ${stepsHtml}
           </div>
