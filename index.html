@@ -203,10 +203,27 @@
     <div id="methods-list"></div>
   </div>
 
+  
+  <div class="container" id="moneymaking-section" style="display:none;">
+    <h2>💸 Moneymaking</h2>
+    <input type="text" id="mmSearchInput" placeholder="Módszer keresése (pl. Vorkath, Herb, Alch, Fungi)...">
+    <div id="mm-status" class="status">Moneymaking módszerek betöltése...</div>
+    <div id="mm-list"></div>
+  </div>
+
+  <div class="container" id="bosses-section" style="display:none;">
+    <h2>👹 Bossok (BiS & Req)</h2>
+    <input type="text" id="bossSearchInput" placeholder="Boss keresése (pl. Vorkath, Zulrah, Bandos, Raids, Hydra)...">
+    <div id="boss-status" class="status">Boss adatok betöltése...</div>
+    <div id="boss-list"></div>
+  </div>
+
   <nav>
     <button class="active" onclick="showTab('ge', this)">💰 G.E. Árak</button>
     <button onclick="showTab('quests', this)">📜 Questek</button>
     <button onclick="showTab('skills', this)">🪓 Skillek</button>
+      <button onclick="showTab('moneymaking', this)">💸 GP</button>
+    <button onclick="showTab('bosses', this)">👹 Boss</button>
   </nav>
 
   <script>
@@ -215,13 +232,13 @@
     }
 
     function showTab(tabName, btn) {
-      document.getElementById('ge-section').style.display = tabName === 'ge' ? 'block' : 'none';
-      document.getElementById('quests-section').style.display = tabName === 'quests' ? 'block' : 'none';
-      document.getElementById('skills-section').style.display = tabName === 'skills' ? 'block' : 'none';
-
+      ['ge-section', 'quests-section', 'skills-section', 'moneymaking-section', 'bosses-section'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.style.display = (id === tabName + '-section') ? 'block' : 'none';
+      });
       document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-    }
+      if (btn) btn.classList.add('active');
+    } }
 
     let allItems = [];
     let latestPrices = {};
@@ -460,6 +477,155 @@
     loadOSRSData();
     loadQuests();
     loadSkills();
+  
+    let allMoneymaking = [];
+    let allBosses = [];
+
+    function renderMoneymaking(filterText = '') {
+      const listEl = document.getElementById('mm-list');
+      const statusEl = document.getElementById('mm-status');
+      if (!listEl || !statusEl) return;
+      const q = (filterText || '').toLowerCase().trim();
+      listEl.innerHTML = '';
+
+      const filtered = allMoneymaking.filter(m =>
+        (m.name || '').toLowerCase().includes(q) ||
+        (m.category || '').toLowerCase().includes(q) ||
+        (m.requirements || []).some(r => r.toLowerCase().includes(q))
+      );
+
+      if (filtered.length === 0) {
+        statusEl.innerText = 'Nincs találat a moneymaking módszerek között.';
+        return;
+      }
+      statusEl.innerText = '';
+
+      filtered.forEach(m => {
+        let gpText = (typeof m.estimatedGpPerHr === 'number')
+          ? Math.round(m.estimatedGpPerHr).toLocaleString() + ' gp/óra'
+          : 'Változó';
+
+        if (m.calcType === 'nature_rune_margin') {
+          const naturePrice = (typeof latestPrices !== 'undefined' && latestPrices['561'] && latestPrices['561'].high) || 0;
+          gpText = naturePrice > 0
+            ? `Nature rune: ${naturePrice.toLocaleString()} gp/db`
+            : 'Tárgy- és Nature rune ár függő';
+        }
+
+        const reqs = (m.requirements || []).join(' • ');
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="quest-header" onclick="this.nextElementSibling.classList.toggle('open')">
+            <div>
+              <div class="quest-title">${m.name}</div>
+              <div class="quest-meta">${m.category || 'Általános'}</div>
+            </div>
+            <div style="color:#00ff00; font-weight:bold; font-size:0.9rem;">${gpText}</div>
+          </div>
+          <div class="quest-body open">
+            <div style="color:#c0b090; font-size:0.9rem; margin-bottom:8px;">
+              <strong>Követelmények:</strong> ${reqs || 'Nincs megadva'}
+            </div>
+            <div style="color:#f5ebd6; font-size:0.92rem; line-height:1.45;">
+              ${m.notes || ''}
+            </div>
+          </div>
+        `;
+        listEl.appendChild(card);
+      });
+    }
+
+    async function loadMoneymaking() {
+      try {
+        const res = await fetch('./moneymaking.json');
+        allMoneymaking = await res.json();
+        renderMoneymaking();
+      } catch (e) {
+        const statusEl = document.getElementById('mm-status');
+        if (statusEl) statusEl.innerText = 'Nem sikerült betölteni a moneymaking.json fájlt.';
+      }
+    }
+
+    function renderBosses(filterText = '') {
+      const listEl = document.getElementById('boss-list');
+      const statusEl = document.getElementById('boss-status');
+      if (!listEl || !statusEl) return;
+      const q = (filterText || '').toLowerCase().trim();
+      listEl.innerHTML = '';
+
+      const filtered = allBosses.filter(b =>
+        (b.name || '').toLowerCase().includes(q) ||
+        (b.requirements || []).some(r => r.toLowerCase().includes(q)) ||
+        Object.values(b.bisGear || {}).some(g => g.toLowerCase().includes(q))
+      );
+
+      if (filtered.length === 0) {
+        statusEl.innerText = 'Nincs találat a bossok között.';
+        return;
+      }
+      statusEl.innerText = '';
+
+      filtered.forEach(b => {
+        const reqHtml = (b.requirements || []).map(r => `<div class="step-item"><span>• ${r}</span></div>`).join('');
+        const gearHtml = Object.entries(b.bisGear || {}).map(([st, gt]) =>
+          `<div style="margin-bottom:6px;"><strong style="color:#ffff00; text-transform:capitalize;">${st}:</strong> <span>${gt}</span></div>`
+        ).join('');
+        const mechHtml = (b.mechanics || []).map((m, i) =>
+          `<div class="step-item"><span>${i + 1}. ${m}</span></div>`
+        ).join('');
+        const drops = (b.notableDrops || []).join(', ');
+
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="quest-header" onclick="this.nextElementSibling.classList.toggle('open')">
+            <div>
+              <div class="quest-title">${b.name}</div>
+              <div class="quest-meta">${b.combatLevel ? 'Combat lvl: ' + b.combatLevel : 'Raid / Csapat'}</div>
+            </div>
+            <span style="color:#ffff00;">▼</span>
+          </div>
+          <div class="quest-body">
+            <div style="color:#c0b090; font-size:0.9rem; margin-bottom:8px;">
+              <strong style="color:#ffff00;">Követelmények (Req):</strong>
+              ${reqHtml}
+            </div>
+            <div style="color:#f5ebd6; font-size:0.9rem; margin-bottom:10px;">
+              <strong style="color:#00ff00;">Best-in-Slot (BiS) Gear:</strong>
+              ${gearHtml}
+            </div>
+            <div style="color:#ffff00; font-weight:bold; font-size:0.9rem; margin-bottom:6px;">Mechanika és tippek:</div>
+            ${mechHtml}
+            <div style="color:#c0b090; font-size:0.88rem; margin-top:8px;">
+              <strong style="color:#ff981f;">Főbb dropok:</strong> ${drops}
+            </div>
+          </div>
+        `;
+        listEl.appendChild(card);
+      });
+    }
+
+    async function loadBosses() {
+      try {
+        const res = await fetch('./bosses.json');
+        allBosses = await res.json();
+        renderBosses();
+      } catch (e) {
+        const statusEl = document.getElementById('boss-status');
+        if (statusEl) statusEl.innerText = 'Nem sikerült betölteni a bosses.json fájlt.';
+      }
+    }
+
+    const mmIn = document.getElementById('mmSearchInput');
+    if (mmIn) mmIn.addEventListener('input', e => renderMoneymaking(e.target.value));
+
+    const bossIn = document.getElementById('bossSearchInput');
+    if (bossIn) bossIn.addEventListener('input', e => renderBosses(e.target.value));
+
+    loadMoneymaking();
+    loadBosses();
+
   </script>
 </body>
 </html>
