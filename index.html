@@ -13,7 +13,7 @@
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       margin: 0;
       padding: 0;
-      padding-bottom: 70px;
+      padding-bottom: 75px;
     }
     header {
       background-color: #3e3529;
@@ -31,7 +31,7 @@
       max-width: 600px;
       margin: auto;
     }
-    input[type="text"] {
+    input[type="text"], input[type="number"], select {
       width: 100%;
       padding: 12px;
       font-size: 1rem;
@@ -40,14 +40,21 @@
       color: #ffff00;
       border-radius: 5px;
       box-sizing: border-box;
-      margin-bottom: 15px;
+      margin-bottom: 12px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
     }
     .card {
       background-color: #3e3529;
       border: 2px solid #5c4e3c;
       border-radius: 6px;
       padding: 12px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
+    }
+    .ge-card {
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -77,6 +84,63 @@
       text-align: center;
       color: #c0b090;
       font-style: italic;
+    }
+    .quest-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+    .quest-title {
+      color: #ffff00;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+    .quest-meta {
+      color: #c0b090;
+      font-size: 0.85rem;
+      margin-top: 4px;
+    }
+    .quest-body {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid #5c4e3c;
+      display: none;
+    }
+    .quest-body.open {
+      display: block;
+    }
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 8px;
+      color: #f5ebd6;
+      font-size: 0.95rem;
+    }
+    .step-item input[type="checkbox"] {
+      margin-top: 3px;
+      transform: scale(1.2);
+    }
+    .xp-summary {
+      background-color: #1e1811;
+      border: 1px solid #5c4e3c;
+      border-radius: 5px;
+      padding: 10px;
+      margin-bottom: 12px;
+      color: #f5ebd6;
+      font-size: 0.95rem;
+    }
+    .method-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .actions-count {
+      color: #00ff00;
+      font-weight: bold;
+      white-space: nowrap;
     }
     nav {
       position: fixed;
@@ -116,12 +180,27 @@
 
   <div class="container" id="quests-section" style="display:none;">
     <h2>📜 Quest Guide-ok</h2>
-    <p style="color:#c0b090;">A következő lépésben ide építjük be a küldetéseket!</p>
+    <input type="text" id="questSearchInput" placeholder="Quest keresése (pl. Cook's Assistant, Dragon Slayer)...">
+    <div id="quests-status" class="status">Questek betöltése...</div>
+    <div id="quests-list"></div>
   </div>
 
   <div class="container" id="skills-section" style="display:none;">
     <h2>🪓 Skill Training</h2>
-    <p style="color:#c0b090;">A következő lépésben ide kerülnek a fejlődési módszerek!</p>
+    <select id="skillSelect"></select>
+    <div class="grid-2">
+      <div>
+        <label for="currentLevelInput" style="font-size:0.85rem; color:#c0b090;">Jelenlegi szint (1-99)</label>
+        <input type="number" id="currentLevelInput" min="1" max="99" value="1">
+      </div>
+      <div>
+        <label for="targetLevelInput" style="font-size:0.85rem; color:#c0b090;">Cél szint (2-99)</label>
+        <input type="number" id="targetLevelInput" min="2" max="99" value="50">
+      </div>
+    </div>
+    <div id="xpSummary" class="xp-summary">Szükséges XP kiszámítása...</div>
+    <div id="skills-status" class="status">Skillek betöltése...</div>
+    <div id="methods-list"></div>
   </div>
 
   <nav>
@@ -139,7 +218,7 @@
       document.getElementById('ge-section').style.display = tabName === 'ge' ? 'block' : 'none';
       document.getElementById('quests-section').style.display = tabName === 'quests' ? 'block' : 'none';
       document.getElementById('skills-section').style.display = tabName === 'skills' ? 'block' : 'none';
-      
+
       document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
     }
@@ -182,7 +261,7 @@
       }
 
       document.getElementById('status').innerText = '';
-      
+
       const matches = allItems
         .filter(item => item.name.toLowerCase().includes(query))
         .slice(0, 20);
@@ -200,7 +279,7 @@
         const iconUrl = `https://oldschool.runescape.wiki/images/${iconName}`;
 
         const card = document.createElement('div');
-        card.className = 'card';
+        card.className = 'card ge-card';
         card.innerHTML = `
           <div class="item-info">
             <img src="${iconUrl}" alt="${item.name}" onerror="this.style.display='none'">
@@ -218,7 +297,159 @@
       });
     });
 
+    let allQuests = [];
+    const savedChecks = JSON.parse(localStorage.getItem('osrs_quest_steps') || '{}');
+
+    function toggleStep(key, checked) {
+      savedChecks[key] = checked;
+      localStorage.setItem('osrs_quest_steps', JSON.stringify(savedChecks));
+    }
+
+    function renderQuests(filterText = '') {
+      const listEl = document.getElementById('quests-list');
+      const statusEl = document.getElementById('quests-status');
+      const q = filterText.toLowerCase().trim();
+      listEl.innerHTML = '';
+
+      const filtered = allQuests.filter(quest =>
+        quest.name.toLowerCase().includes(q) ||
+        quest.difficulty.toLowerCase().includes(q)
+      );
+
+      if (filtered.length === 0) {
+        statusEl.innerText = 'Nincs találat a questek között.';
+        return;
+      }
+
+      statusEl.innerText = '';
+
+      filtered.forEach(quest => {
+        const card = document.createElement('div');
+        card.className = 'card';
+
+        const stepsHtml = quest.steps.map((stepText, idx) => {
+          const stepKey = `${quest.id}_${idx}`;
+          const isChecked = savedChecks[stepKey] ? 'checked' : '';
+          return `
+            <label class="step-item">
+              <input type="checkbox" ${isChecked} onchange="toggleStep('${stepKey}', this.checked)">
+              <span>${idx + 1}. ${stepText}</span>
+            </label>
+          `;
+        }).join('');
+
+        const reqText = quest.requirements && quest.requirements.length
+          ? quest.requirements.join(', ')
+          : 'Nincs megadva';
+
+        card.innerHTML = `
+          <div class="quest-header" onclick="this.nextElementSibling.classList.toggle('open')">
+            <div>
+              <div class="quest-title">${quest.name}</div>
+              <div class="quest-meta">Nehézség: ${quest.difficulty} • Hossz: ${quest.length}</div>
+            </div>
+            <span style="color:#ffff00;">▼</span>
+          </div>
+          <div class="quest-body">
+            <div style="color:#c0b090; font-size:0.9rem; margin-bottom:10px;">
+              <strong>Követelmények:</strong> ${reqText}
+            </div>
+            ${stepsHtml}
+          </div>
+        `;
+        listEl.appendChild(card);
+      });
+    }
+
+    async function loadQuests() {
+      try {
+        const res = await fetch('./quests.json');
+        allQuests = await res.json();
+        renderQuests();
+      } catch (e) {
+        document.getElementById('quests-status').innerText = 'Nem sikerült betölteni a quests.json fájlt.';
+      }
+    }
+
+    document.getElementById('questSearchInput').addEventListener('input', function(e) {
+      renderQuests(e.target.value);
+    });
+
+    // Hivatalos OSRS XP tábla 1-99 szintig
+    function xpForLevel(level) {
+      let total = 0;
+      for (let lvl = 1; lvl < level; lvl++) {
+        total += Math.floor(lvl + 300 * Math.pow(2, lvl / 7));
+      }
+      return Math.floor(total / 4);
+    }
+
+    let allSkills = [];
+
+    function renderSkills() {
+      const selectEl = document.getElementById('skillSelect');
+      const curLvl = Math.min(99, Math.max(1, parseInt(document.getElementById('currentLevelInput').value || 1, 10)));
+      const tgtLvl = Math.min(99, Math.max(curLvl, parseInt(document.getElementById('targetLevelInput').value || curLvl, 10)));
+
+      const curXp = xpForLevel(curLvl);
+      const tgtXp = xpForLevel(tgtLvl);
+      const neededXp = Math.max(0, tgtXp - curXp);
+
+      document.getElementById('xpSummary').innerHTML =
+        `<strong>Szükséges XP (${curLvl} → ${tgtLvl}):</strong> ${neededXp.toLocaleString()} XP`;
+
+      const selectedSkill = allSkills.find(s => s.id === selectEl.value) || allSkills[0];
+      const methodsEl = document.getElementById('methods-list');
+      const statusEl = document.getElementById('skills-status');
+      methodsEl.innerHTML = '';
+
+      if (!selectedSkill) {
+        statusEl.innerText = 'Nincs elérhető skill adat.';
+        return;
+      }
+
+      statusEl.innerText = '';
+
+      selectedSkill.methods.forEach(m => {
+        const unlocked = curLvl >= m.minLevel;
+        const actionsNeeded = neededXp > 0 ? Math.ceil(neededXp / m.xpPerAction) : 0;
+
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.style.opacity = unlocked ? '1' : '0.65';
+        card.innerHTML = `
+          <div class="method-row">
+            <div>
+              <div class="quest-title">${m.name}</div>
+              <div class="quest-meta">Min. szint: ${m.minLevel} ${unlocked ? '(Elérhető)' : '(Még zárolt)'} • ${m.xpPerAction} XP / akció</div>
+            </div>
+            <div class="actions-count">${actionsNeeded.toLocaleString()} db</div>
+          </div>
+          <div style="color:#f5ebd6; font-size:0.9rem; margin-top:8px;">${m.notes}</div>
+        `;
+        methodsEl.appendChild(card);
+      });
+    }
+
+    async function loadSkills() {
+      try {
+        const res = await fetch('./skills.json');
+        allSkills = await res.json();
+        const selectEl = document.getElementById('skillSelect');
+        selectEl.innerHTML = allSkills.map(s => `<option value="${s.id}">${s.name}</option>`).join('');
+        renderSkills();
+      } catch (e) {
+        document.getElementById('skills-status').innerText = 'Nem sikerült betölteni a skills.json fájlt.';
+      }
+    }
+
+    document.getElementById('skillSelect').addEventListener('change', renderSkills);
+    document.getElementById('currentLevelInput').addEventListener('input', renderSkills);
+    document.getElementById('targetLevelInput').addEventListener('input', renderSkills);
+
     loadOSRSData();
+    loadQuests();
+    loadSkills();
   </script>
 </body>
 </html>

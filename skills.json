@@ -1,0 +1,34 @@
+[
+  {
+    "id": "woodcutting",
+    "name": "Woodcutting",
+    "methods": [
+      { "name": "Regular trees", "minLevel": 1, "xpPerAction": 25, "notes": "Kezdéshez Lumbridge / Varrock környékén." },
+      { "name": "Oak trees", "minLevel": 15, "xpPerAction": 37.5, "notes": "Gyors és egyszerű, sok helyen elérhető." },
+      { "name": "Willow trees", "minLevel": 30, "xpPerAction": 67.5, "notes": "Draynor Village-ben bank mellett kényelmes." },
+      { "name": "Teak trees (2-tick / normal)", "minLevel": 35, "xpPerAction": 105, "notes": "Fossil Islandon vagy Prifddinasban nagyon jó XP." },
+      { "name": "Yew trees", "minLevel": 60, "xpPerAction": 175, "notes": "Kényelmesebb, alacsonyabb aktivitás mellett." },
+      { "name": "Redwoods", "minLevel": 90, "xpPerAction": 380, "notes": "Woodcutting Guildben (60 WC kell a belépéshez)." }
+    ]
+  },
+  {
+    "id": "fishing",
+    "name": "Fishing",
+    "methods": [
+      { "name": "Shrimp / Anchovies (Net)", "minLevel": 1, "xpPerAction": 10, "notes": "Lumbridge Swamp vagy Draynor." },
+      { "name": "Fly fishing (Trout / Salmon)", "minLevel": 20, "xpPerAction": 50, "notes": "Barbarian Village-ben jó kezdeti XP." },
+      { "name": "Barbarian fishing (Leaping trout/salmon)", "minLevel": 48, "xpPerAction": 60, "notes": "Agility és Strength XP-t is ad." },
+      { "name": "Karambwans", "minLevel": 65, "xpPerAction": 50, "notes": "Gyors bankolás mellett nagyon kedvelt." }
+    ]
+  },
+  {
+    "id": "mining",
+    "name": "Mining",
+    "methods": [
+      { "name": "Copper / Tin ore", "minLevel": 1, "xpPerAction": 17.5, "notes": "Alap kezdő ércek." },
+      { "name": "Iron ore (Powermining)", "minLevel": 15, "xpPerAction": 35, "notes": "Gyors XP, ha kidobálod az érceket." },
+      { "name": "Motherlode Mine", "minLevel": 30, "xpPerAction": 60, "notes": "Pay-dirt bányászat, jó a haladáshoz." },
+      { "name": "Granite (3-tick)", "minLevel": 45, "xpPerAction": 50, "notes": "Nagyon magas XP-ráta haladóknak." }
+    ]
+  }
+]

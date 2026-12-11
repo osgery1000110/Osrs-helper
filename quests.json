@@ -1,0 +1,44 @@
+ [
+  {
+    "id": "cook-assistant",
+    "name": "Cook's Assistant",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": ["Nincs skillkövetelmény", "1 Bucket of milk", "1 Pot of flour", "1 Egg"],
+    "steps": [
+      "Beszélj Cook-kal a Lumbridge Castle konyhájában, és fogadd el a küldetést.",
+      "Szerezz be egy vödör tejet (Bucket of milk) a Lumbridge-i tehenészettől.",
+      "Szerezz be egy adag lisztet (Pot of flour) a malomnál megőrölve és zsákba szedve.",
+      "Szerezz be egy tojást (Egg) a csirkeól környékéről.",
+      "Vidd vissza mindhárom tárgyat Cook-nak a küldetés befejezéséhez."
+    ]
+  },
+  {
+    "id": "romeo-juliet",
+    "name": "Romeo & Juliet",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": ["Nincs skillkövetelmény", "Cadava berries"],
+    "steps": [
+      "Beszélj Romeóval Varrock főterén.",
+      "Menj el Juliethez a Varrocktól délnyugatra lévő házhoz.",
+      "Térj vissza Romeóhoz, majd keresd meg Father Lawrence-t a templomban.",
+      "Szedj Cadava bogyót Varrocktól délkeletre, és vidd el az apothecar-nak egy bájitalért.",
+      "Vidd el a bájitalt Julietnek, majd beszélj újra Romeóval."
+    ]
+  },
+  {
+    "id": "dragon-slayer",
+    "name": "Dragon Slayer",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": ["32 Quest Points", "Elvarg legyőzése", "Anti-dragon shield", "3 Steel nails", "1 Plank", "90 coins"],
+    "steps": [
+      "Beszélj Oziach-hal Edgeville-től nyugatra a parton.",
+      "Menj a Guildmasterhez a Champions' Guildben, és szerezd meg a térkép 3 darabját.",
+      "Beszélj a Draynor Village-i varázslóval (Aggie / Ned / Oracle lépései a térképdarabokhoz).",
+      "Szerezz egy hajót Port Sarimban, és javítsd meg a lyukat (3 Steel nails, 1 Plank, Hammer).",
+      "Vedd fel az Anti-dragon shieldet, utazz Crandorra, és győzd le Elvargot."
+    ]
+  }
+]
