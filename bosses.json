@@ -1,0 +1,260 @@
+[
+  {
+    "id": "king-black-dragon",
+    "name": "King Black Dragon (KBD)",
+    "combatLevel": 276,
+    "requirements": ["Wilderness vagy KBD Lair bejárat", "Anti-dragon shield / Dragonfire shield", "Antifire / Super antifire potion"],
+    "bisGear": {
+      "melee": "Dragon hunter lance / Abyssal whip + Dragon defender + Torva / Bandos + Ferocious gloves + Primordial boots + Infernal/Fire cape",
+      "ranged": "Dragon hunter crossbow + Twisted buckler / Dragonfire ward + Masori (f) / Armadyl + Anguish + Pegasian boots"
+    },
+    "mechanics": [
+      "Kerüld el, hogy közelharcban közvetlenül előtte állj sárkánytűz-védelem nélkül.",
+      "Több támadástípust használ (tűz, fagy, méreg, sokk), ezért a tűzvédelem, a Prayer és az étel/bájital a legfontosabb."
+    ],
+    "notableDrops": ["Draconic visage", "Prince black dragon (pet)", "Dragon pickaxe", "KBD heads"]
+  },
+  {
+    "id": "giant-mole",
+    "name": "Giant Mole",
+    "combatLevel": 230,
+    "requirements": ["Falador Park alatti barlang elérhető", "Ajánlott: Falador Hard Diary (Mole locator)", "Fényforrás (pl. Bullseye lantern / Kandarin headgear)"],
+    "bisGear": {
+      "melee": "Osmumten's fang / Abyssal whip + Avernic/Dragon defender + Torva / Bandos + Primordial boots + Fire/Infernal cape",
+      "ranged": "Twisted bow / Bow of faerdhinen + Crystal / Masori (f)"
+    },
+    "mechanics": [
+      "Alacsonyabb HP-nál beássa magát a föld alá és más helyen bukkan fel; a Falador Hard Diary nyilával könnyen követhető."
+    ],
+    "notableDrops": ["Baby mole (pet)", "Mole skin", "Mole claw"]
+  },
+  {
+    "id": "kalphite-queen",
+    "name": "Kalphite Queen",
+    "combatLevel": 333,
+    "requirements": ["Kalphite Lair elérhető (Rope a bejutáshoz)", "Ajánlott: 75+ harci statok, két harci stílus (Melee + Ranged/Magic)"],
+    "bisGear": {
+      "melee": "Osmumten's fang / Keris partisan (különösen Blue gem / Sun gem) + Avernic/Dragon defender + Torva / Bandos",
+      "ranged": "Bow of faerdhinen / Twisted bow + Full Crystal / Masori (f)"
+    },
+    "mechanics": [
+      "Két fázisa van: az első fázisban közelharc/mágia ellen erősebb (Ranged hatékony), a második fázisban távolsági/mágia ellen erősebb (Melee hatékony)."
+    ],
+    "notableDrops": ["Kalphite princess (pet)", "Dragon chainbody", "KQ head"]
+  },
+  {
+    "id": "dagannoth-kings",
+    "name": "Dagannoth Kings (Rex, Prime, Supreme)",
+    "combatLevel": 303,
+    "requirements": ["Waterbirth Island elérhető", "Ajánlott: 75+ harci statok, tribrid felszerelés vagy Rex safespot"],
+    "bisGear": {
+      "tribrid": "Toxic blowpipe / Bow of faerdhinen (Prime) + Trident of the swamp / Sang (Rex) + Abyssal whip / Fang (Supreme) + Torva/Bandos/Masori/Ancestral"
+    },
+    "mechanics": [
+      "Mindhárom király más harci stílusra sebezhető igazán: Rex közelharccal, Prime mágiával, Supreme távolsági harccal verhető hatékonyan."
+    ],
+    "notableDrops": ["Berserker ring", "Archers ring", "Seers ring", "Dragon axe", "Pet Dagannoth Rex / Prime / Supreme"]
+  },
+  {
+    "id": "sarachnis",
+    "name": "Sarachnis",
+    "combatLevel": 318,
+    "requirements": ["Forthos Dungeon elérhető", "Ajánlott: 70+ Melee/Ranged, Protect from Melee / Magic"],
+    "bisGear": {
+      "melee": "Abyssal bludgeon / Osmumten's fang / Dragon mace + Avernic/Dragon defender + Bandos/Torva + Fire/Infernal cape"
+    },
+    "mechanics": [
+      "Válts Protect from Melee és Protect from Magic között a támadásai alapján, és kezeld a megjelenő kis pókokat (Minions)."
+    ],
+    "notableDrops": ["Sraracha (pet)", "Sarachnis cudgel", "Giant egg sac(full)", "Red spider eggs"]
+  },
+  {
+    "id": "vorkath",
+    "name": "Vorkath",
+    "combatLevel": 732,
+    "requirements": ["Dragon Slayer II teljesítve", "Ajánlott: 80+ Ranged/Defence, 70+ Prayer, Salve amulet (ei)"],
+    "bisGear": {
+      "ranged": "Dragon hunter crossbow + Dragonfire ward (vagy Twisted bow / Zaryte crossbow) + Full Masori (f) / Armadyl + Anguish + Pegasian boots + Ava's assembler",
+      "melee": "Dragon hunter lance + Avernic defender + Full Torva / Bandos + Primordial boots + Ferocious gloves"
+    },
+    "mechanics": [
+      "Sárga tűzgolyó (Zombified Spawn): azonnal válts Crumble Undead varázslatra és pusztítsd el a spawnt, mielőtt elér.",
+      "Zöld savas fázis: sétálj folyamatosan, ne állj meg egy helyben."
+    ],
+    "notableDrops": ["Superior dragon bones", "Vorkath's head", "Draconic / Skeletal visage", "Vorki (pet)"]
+  },
+  {
+    "id": "zulrah",
+    "name": "Zulrah",
+    "combatLevel": 725,
+    "requirements": ["Regicide teljesítve", "Ajánlott: 80+ Ranged & Magic, 70+ Prayer, Antivenom+ vagy Cure me"],
+    "bisGear": {
+      "hybrid": "Twisted bow / Bow of faerdhinen + Sang/Trident of the swamp + Full Crystal / Masori + Ancestral / Virtus + Ring of suffering (ri)"
+    },
+    "mechanics": [
+      "Zöld (Ranged) fázisban Protect from Missiles, kék (Magic) fázisban Protect from Magic aktív; piros (Melee) fázisnál lépj el az útjából.",
+      "Kerüld el a mérgező gázfelhőket."
+    ],
+    "notableDrops": ["Tanzanite fang", "Magic fang", "Serpentine visage", "Pet snakeling"]
+  },
+  {
+    "id": "general-graardor",
+    "name": "General Graardor (Bandos)",
+    "combatLevel": 624,
+    "requirements": ["God Wars Dungeon elérhető", "Ajánlott: 80+ harci statok, csapat vagy haladó solo technika"],
+    "bisGear": {
+      "melee": "Scythe of Vitur / Osmumten's fang + Avernic defender + Torva / Bandos + Infernal/Fire cape",
+      "ranged": "Bow of faerdhinen + Full Crystal (kite/altar-door módszerhez)"
+    },
+    "mechanics": [
+      "Erős közelharci sebzése mellett figyelj a testőrei távolsági és mágikus támadásaira is."
+    ],
+    "notableDrops": ["Bandos tassets", "Bandos chestplate", "Bandos boots", "Bandos hilt", "Pet general graardor"]
+  },
+  {
+    "id": "kreearra",
+    "name": "Kree'arra (Armadyl)",
+    "combatLevel": 580,
+    "requirements": ["God Wars Dungeon elérhető", "Ajánlott: 80+ Ranged/Defence, Ranged felszerelés"],
+    "bisGear": {
+      "ranged": "Twisted bow / Bow of faerdhinen / Armadyl crossbow + Masori (f) / Crystal + Anguish + Pegasian boots + Ava's assembler"
+    },
+    "mechanics": [
+      "Főként távolsági támadást használ (Protect from Missiles), de a testőrei mágikus/közelharci sebzést is adnak."
+    ],
+    "notableDrops": ["Armadyl helmet", "Armadyl chestplate", "Armadyl chainskirt", "Armadyl hilt", "Pet kree'arra"]
+  },
+  {
+    "id": "commander-zilyana",
+    "name": "Commander Zilyana (Saradomin)",
+    "combatLevel": 596,
+    "requirements": ["God Wars Dungeon elérhető", "Ajánlott: 80+ Ranged/Melee, jó mozgékonyság"],
+    "bisGear": {
+      "ranged": "Twisted bow / Bow of faerdhinen + Full Crystal / Masori (f) + Pegasian boots",
+      "melee": "Osmumten's fang / Abyssal tentacle + Torva / Bandos"
+    },
+    "mechanics": [
+      "Gyors mozgású főnök, közelharci és mágikus támadással; futás/kite mellett jól kontrollálható."
+    ],
+    "notableDrops": ["Saradomin hilt", "Armadyl crossbow", "Saradomin's light", "Pet zilyana"]
+  },
+  {
+    "id": "kril-tsutsaroth",
+    "name": "K'ril Tsutsaroth (Zamorak)",
+    "combatLevel": 650,
+    "requirements": ["God Wars Dungeon elérhető", "Ajánlott: 80+ harci statok, Prayer / védelem"],
+    "bisGear": {
+      "melee": "Arclight / Emberlight / Osmumten's fang + Avernic/Dragon defender + Torva / Bandos",
+      "ranged": "Bow of faerdhinen + Full Crystal"
+    },
+    "mechanics": [
+      "Démonként az Arclight / Emberlight különösen hatékony ellene; ügyelj a testőrökre és a spec támadására."
+    ],
+    "notableDrops": ["Zamorakian spear", "Staff of the dead", "Zamorak hilt", "Pet k'ril tsutsaroth"]
+  },
+  {
+    "id": "alchemical-hydra",
+    "name": "Alchemical Hydra",
+    "combatLevel": 426,
+    "requirements": ["95 Slayer", "Karuulm Slayer Dungeon", "Shayzien tier 5 armor / Boots of stone"],
+    "bisGear": {
+      "ranged": "Twisted bow / Dragon hunter crossbow + Twisted buckler / Dragonfire ward + Full Masori (f) + Anguish + Ava's assembler"
+    },
+    "mechanics": [
+      "Minden 3. támadás után vált Ranged és Magic között; a fázisváltásoknál húzd a megfelelő színű szellőzőkre."
+    ],
+    "notableDrops": ["Hydra's claw", "Hydra leather", "Hydra's tail", "Ikk Hydras (pet)"]
+  },
+  {
+    "id": "phantom-muspah",
+    "name": "Phantom Muspah",
+    "combatLevel": 754,
+    "requirements": ["Secrets of the North teljesítve", "Ajánlott: 80+ Ranged/Magic, Smite / Redemption / Prayer"],
+    "bisGear": {
+      "hybrid": "Twisted bow / Bow of faerdhinen + Sanguinesti / Trident of the swamp + Masori (f) / Crystal + Ancestral / Virtus"
+    },
+    "mechanics": [
+      "Vált a Ranged, Melee és Shield fázisok között; a pajzsfázisnál használd a megfelelő támadást és kerüld a tüskéket/villámokat."
+    ],
+    "notableDrops": ["Ancient essence", "Venator shard", "Ancient icon", "Muphin (pet)"]
+  },
+  {
+    "id": "tormented-demons",
+    "name": "Tormented Demons",
+    "combatLevel": 450,
+    "requirements": ["While Guthix Sleeps teljesítve", "Ajánlott: több harci stílus (Melee + Ranged/Magic)"],
+    "bisGear": {
+      "hybrid": "Emberlight / Arclight + Burning claws / Dragon claws + Bow of faerdhinen / Twisted bow + Masori/Crystal/Torva"
+    },
+    "mechanics": [
+      "Védekezési/támadási stílusváltásaikhoz alkalmazkodva válts fegyvert és imát, és reagálj a speciális támadásaikra."
+    ],
+    "notableDrops": ["Tormented synapse", "Burning claw", "Smouldering gland"]
+  },
+  {
+    "id": "araxxor",
+    "name": "Araxxor",
+    "combatLevel": 567,
+    "requirements": ["92 Slayer", "Araxyte slayer task (ajánlott)", "Ajánlott: 85+ Melee/Ranged, jó mozgás"],
+    "bisGear": {
+      "melee": "Scythe of Vitur / Soulreaper axe / Osmumten's fang + Avernic defender + Torva / Bandos + Infernal cape",
+      "ranged": "Twisted bow / Bow of faerdhinen + Masori (f) / Crystal"
+    },
+    "mechanics": [
+      "Figyeld a savas/robbanó mechanikákat, a kis pókokat és a fázisátmeneteket, és ne állj a veszélyzónákban."
+    ],
+    "notableDrops": ["Noxious halberd pieces", "Araxyte fang", "Nid (pet)"]
+  },
+  {
+    "id": "nex",
+    "name": "Nex",
+    "combatLevel": 1056,
+    "requirements": ["Ancient Prison / God Wars Dungeon", "Ajánlott: csapat (mass vagy small team), 85+ harci statok"],
+    "bisGear": {
+      "ranged_hybrid": "Zaryte crossbow / Twisted bow / Fang + Full Masori (f) / Torva + Zaryte vambraces + Anguish"
+    },
+    "mechanics": [
+      "Öt fázison át tart (Smoke, Shadow, Blood, Ice, Zaros) a négy mage-dzsel; a fázisváltásoknál kövesd a csapat hívásait."
+    ],
+    "notableDrops": ["Torva full helm / platebody / platelegs", "Zaryte vambraces", "Ancient hilt", "Nexling (pet)"]
+  },
+  {
+    "id": "chambers-of-xeric",
+    "name": "Chambers of Xeric (CoX / Raids 1)",
+    "combatLevel": 0,
+    "requirements": ["Ajánlott: 80–90+ harci statok, 78+ Herblore (vagy csapat), 55+ Thieving/Mining/Woodcutting"],
+    "bisGear": {
+      "tribrid": "Twisted bow + Scythe of Vitur + Sang/Trident + Full Masori (f) + Torva + Ancestral + Dragon hunter lance"
+    },
+    "mechanics": [
+      "Változó szobák (Tekton, Vasa, Mystics, Shamans stb.) után a végső boss Great Olm következik, ahol a kezek és a fej támadásaihoz igazítva kell mozogni és imádkozni."
+    ],
+    "notableDrops": ["Twisted bow", "Kodai insignia", "Dragon claws", "Ancestral robe set", "Olmlet (pet)"]
+  },
+  {
+    "id": "theatre-of-blood",
+    "name": "Theatre of Blood (ToB / Raids 2)",
+    "combatLevel": 0,
+    "requirements": ["A Taste of Hope teljesítve", "Ajánlott: 85–90+ harci statok, csapat"],
+    "bisGear": {
+      "melee_hybrid": "Scythe of Vitur + Osmumten's fang + Blowpipe/Twisted bow + Torva + Void/Masori + Avernic defender"
+    },
+    "mechanics": [
+      "Hat fő kihívás (Maiden, Bloat, Nylocas, Sotetseg, Xarpus, Verzik Vitur) szigorú csapatkoordinációval, pontos mozgással és imaváltással."
+    ],
+    "notableDrops": ["Scythe of Vitur", "Avernic defender hilt", "Justiciar armor set", "Lil' zik (pet)"]
+  },
+  {
+    "id": "tombs-of-amascut",
+    "name": "Tombs of Amascut (ToA / Raids 3)",
+    "combatLevel": 0,
+    "requirements": ["Beneath Cursed Sands teljesítve", "Ajánlott: 80–90+ harci statok, választható Raid Level (Invocation)"],
+    "bisGear": {
+      "tribrid": "Osmumten's fang + Twisted bow / Bowfa + Shadow/Trident + Masori (f) / Crystal / Ancestral + Keris partisan"
+    },
+    "mechanics": [
+      "A négy útvonal (Ba-Ba, Kephri, Zebak, Akha) és a Warden finálé a bekapcsolt Invocation szintektől függően egyre több mechanikát és sebzést hoz."
+    ],
+    "notableDrops": ["Tumeken's shadow", "Osmumten's fang", "Lightbearer", "Masori armor set", "Tumeken's pet"]
+  }
+]

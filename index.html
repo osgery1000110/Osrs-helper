@@ -463,3 +463,82 @@
   </script>
 </body>
 </html>
+cat << 'EOF' > moneymaking.json
+[
+  {
+      "id": "high-alch-profit",
+          "name": "High Level Alchemy (Profitable items)",
+              "category": "Magic / Skiller",
+                  "requirements": ["55 Magic", "Nature rune", "Alch-elhető tárgyak"],
+                      "baseGpPerAction": 0,
+                          "notes": "Használd a G.E. Árak fület, hogy a Nature rune + tárgy ára alacsonyabb legyen, mint a High Alch érték. Kb. 1,200 akció/óra tempó mellett stabil, alacsony kockázatú bevétel és Magic XP.",
+                              "calcType": "nature_rune_margin"
+                                },
+                                  {
+                                      "id": "mort-myre-fungi",
+                                          "name": "Mort Myre Fungi (Nature Spirit)",
+                                              "category": "Mid-level / Gathering",
+                                                  "requirements": ["Nature Spirit quest", "Silver sickle (b) / Ivandis flail", "Fairy ring / Burgh de Rott teleport"],
+                                                      "baseGpPerAction": 1800,
+                                                          "notes": "Áldsd meg a kidőlt rönköket a Morytaniai mocsárban, gyűjtsd be a gombákat, és bankolj. Kiemelkedő korai/középszintű bevétel különösebb felszerelés nélkül.",
+                                                              "calcType": "static_hr",
+                                                                  "estimatedGpPerHr": 950000
+                                                                    },
+                                                                      {
+                                                                          "id": "vorkath-money",
+                                                                              "name": "Vorkath (Dragon Slayer II után)",
+                                                                                  "category": "PvM / Bossing",
+                                                                                      "requirements": ["Dragon Slayer II", "70+ Ranged / Melee", "Salve amulet (ei)", "Anti-dragon shield / Dragonfire ward", "BGS vagy Bone crossbow (spec)"],
+                                                                                          "baseGpPerAction": 130000,
+                                                                                              "notes": "Rendkívül kiszámítható, stabil PvM profit a rendszeres csont-, bőr-, és egyéb dropok miatt. Figyelj a savas fázisra, a Zombified Spawnra és a tűzgolyóra.",
+                                                                                                  "calcType": "static_hr",
+                                                                                                      "estimatedGpPerHr": 3400000
+                                                                                                        },
+                                                                                                          {
+                                                                                                              "id": "zulrah-money",
+                                                                                                                  "name": "Zulrah (Regicide után)",
+                                                                                                                      "category": "PvM / Bossing",
+                                                                                                                          "requirements": ["Regicide quest", "75+ Ranged & Magic", "Serpentine helm / Antivenom+", "Ring of suffering (ri)"],
+                                                                                                                              "baseGpPerAction": 120000,
+                                                                                                                                  "notes": "Rotációalapú boss: tanuld meg a 4 fő mintát, válts gyorsan Ranged és Magic gear között, és ne állj a mérgező füstbe.",
+                                                                                                                                      "calcType": "static_hr",
+                                                                                                                                          "estimatedGpPerHr": 3100000
+                                                                                                                                            },
+                                                                                                                                              {
+                                                                                                                                                  "id": "herb-runs",
+                                                                                                                                                      "name": "Herb Runs (Farming)",
+                                                                                                                                                          "category": "Daily / Farming",
+                                                                                                                                                              "requirements": ["32+ Farming (Ranarr / Snapdragon / Torstol)", "Magic secateurs", "Ultra-compost / Bottomless compost bucket", "Patch teleportok"],
+                                                                                                                                                                  "baseGpPerAction": 180000,
+                                                                                                                                                                      "notes": "Egyetlen teljes kör kb. 6–8 perc, és több százezer GP-t hozhat a szüretelt gyógynövények árától és a Magic secateurs bónusztól függően.",
+                                                                                                                                                                          "calcType": "static_hr",
+                                                                                                                                                                              "estimatedGpPerHr": 2600000
+                                                                                                                                                                                },
+                                                                                                                                                                                  {
+                                                                                                                                                                                      "id": "guardians-of-the-rift",
+                                                                                                                                                                                          "name": "Guardians of the Rift (Runecraft)",
+                                                                                                                                                                                              "category": "Minigame / Skiller",
+                                                                                                                                                                                                  "requirements": ["27 Runecraft", "Temple of the Eye quest", "Colossal pouch (magasabb szinten)"],
+                                                                                                                                                                                                      "baseGpPerAction": 0,
+                                                                                                                                                                                                          "notes": "Rúnakészítő minijáték, amely egyszerre ad Runecraft XP-t, rúnákat, ládákat és esélyt ritkább jutalmakra.",
+                                                                                                                                                                                                              "calcType": "static_hr",
+                                                                                                                                                                                                                  "estimatedGpPerHr": 1400000
+                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                    ]
+                                                                                                                                                                                                                    EOF
+
+                                                                                                                                                                                                                    cat << 'EOF' > bosses.json
+                                                                                                                                                                                                                    [
+                                                                                                                                                                                                                      {
+                                                                                                                                                                                                                          "id": "king-black-dragon",
+                                                                                                                                                                                                                              "name": "King Black Dragon (KBD)",
+                                                                                                                                                                                                                                  "combatLevel": 276,
+                                                                                                                                                                                                                                      "requirements": ["Wilderness belépés (vagy KBD Lair bejárat)", "Anti-dragon shield vagy Dragonfire shield", "Antifire potion / Super antifire"],
+                                                                                                                                                                                                                                          "bisGear": {
+                                                                                                                                                                                                                                                "melee": "Dragon hunter lance / Abyssal whip + Dragon defender + Bandos / Torva + Ferocious gloves + Primordial boots + Fire/Infernal cape",
+                                                                                                                                                                                                                                                      "ranged": "Dragon hunter crossbow + Twisted buckler / Dragonfire ward + Armadyl / Masori + Anguish + Pegasian boots"
+                                                                                                                                                                                                                                                          },
+                                                                                                                                                                                                                                                              "mechanics": [
+                                                                                                                                                                                                                                                                    "Közelharcban vigyázz a taposásra és a sárkánytűzre — sose állj közvetlenül előtte védelem nélkül.",
+                                                                                                                                                                                                                                                                          "Több
+                                                                                                                                                                                                                                                                          
