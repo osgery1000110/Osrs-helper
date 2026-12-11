@@ -59,7 +59,48 @@
       align-items: center;
       justify-content: space-between;
     }
-    .item-info {
+    .item-info {python3 - << 'EOF'
+    with open("index.html", "r", encoding="utf-8") as f:
+        html = f.read()
+
+        start_marker = "'-ot vagy ']' karaktert a tömb végén
+                    eof_pos = html.find("EOF", s + len(start_marker))
+                        bracket_pos = html.find("]", s + len(start_marker))
+
+                            candidates = [p for p in [eof_pos + 3 if eof_pos != -1 else -1, bracket_pos + 1 if bracket_pos != -1 else -1] if p > s]
+                                if candidates:
+                                        end = min(candidates)
+                                                # Ha közvetlenül utána 'EOF' áll, azt is levágjuk
+                                                        if html[end:].lstrip().startswith("EOF"):
+                                                                    end = html.find("EOF", end) + 3
+                                                                            html = html[:s] + html[end:]
+                                                                                else:
+                                                                                        # Biztonsági vágás a következő HTML tag-ig
+                                                                                                next_tag = html.find("<", s + len(start_marker))
+                                                                                                        html = html[:s] + (html[next_tag:] if next_tag != -1 else "")
+
+                                                                                                        with open("index.html", "w", encoding="utf-8") as f:
+                                                                                                            f.write(html)
+
+                                                                                                            # Service Worker cache verzió léptetése, ha van sw.js
+                                                                                                            try:
+                                                                                                                with open("sw.js", "r", encoding="utf-8") as f:
+                                                                                                                        sw = f.read()
+                                                                                                                            import re
+                                                                                                                                sw_new = re.sub(r"(CACHE_NAME\s*=\s*['\"][^'\"]*?)(\d+)(['\"])", lambda m: f"{m.group(1)}{int(m.group(2))+1}{m.group(3)}", sw)
+                                                                                                                                    if sw_new == sw and "cache" in sw.lower():
+                                                                                                                                            sw_new = sw + "\n// cache bump\n"
+                                                                                                                                                with open("sw.js", "w", encoding="utf-8") as f:
+                                                                                                                                                        f.write(sw_new)
+                                                                                                                                                            print("sw.js frissítve.")
+                                                                                                                                                            except FileNotFoundError:
+                                                                                                                                                                print("Nincs sw.js a gyökérmappában.")
+
+                                                                                                                                                                print("Maradt-e 'cat <<' az index.html-ben?:", "cat <<" in html)
+                                                                                                                                                                EOF
+
+                                                                                                                                                                git add . && git commit -m "Remove raw moneymaking command text from index.html and bump cache" && git push
+                                                                                                                                                                
       display: flex;
       align-items: center;
       gap: 12px;
@@ -629,13 +670,7 @@
   </script>
 </body>
 </html>
-cat << 'EOF' > moneymaking.json
-[
-  {
-      "id": "high-alch-profit",
-          "name": "High Level Alchemy (Profitable items)",
-              "category": "Magic / Skiller",
-                  "requirements": ["55 Magic", "Nature rune", "Alch-elhető tárgyak"],
+,
                       "baseGpPerAction": 0,
                           "notes": "Használd a G.E. Árak fület, hogy a Nature rune + tárgy ára alacsonyabb legyen, mint a High Alch érték. Kb. 1,200 akció/óra tempó mellett stabil, alacsony kockázatú bevétel és Magic XP.",
                               "calcType": "nature_rune_margin"
