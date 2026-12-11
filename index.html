@@ -1,277 +1,85 @@
 <!DOCTYPE html>
 <html lang="hu">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>OSRS Helper</title>
-  <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#3e3529">
+  <link rel="manifest" href="./manifest.json" />
   <style>
-    body {
-      background-color: #2b2319;
-      color: #ff981f;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      margin: 0;
-      padding: 0;
-      padding-bottom: 75px;
-    }
-    header {
-      background-color: #3e3529;
-      padding: 15px;
-      text-align: center;
-      border-bottom: 3px solid #5c4e3c;
-    }
-    header h1 {
-      margin: 0;
-      font-size: 1.4rem;
-      text-shadow: 2px 2px #000;
-    }
-    .container {
-      padding: 15px;
-      max-width: 600px;
-      margin: auto;
-    }
-    input[type="text"], input[type="number"], select {
-      width: 100%;
-      padding: 12px;
-      font-size: 1rem;
-      background-color: #1e1811;
-      border: 2px solid #5c4e3c;
-      color: #ffff00;
-      border-radius: 5px;
-      box-sizing: border-box;
-      margin-bottom: 12px;
-    }
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-    .card {
-      background-color: #3e3529;
-      border: 2px solid #5c4e3c;
-      border-radius: 6px;
-      padding: 12px;
-      margin-bottom: 12px;
-    }
-    .ge-card {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .item-info {python3 - << 'EOF'
-    with open("index.html", "r", encoding="utf-8") as f:
-        html = f.read()
-
-        start_marker = "'-ot vagy ']' karaktert a tömb végén
-                    eof_pos = html.find("EOF", s + len(start_marker))
-                        bracket_pos = html.find("]", s + len(start_marker))
-
-                            candidates = [p for p in [eof_pos + 3 if eof_pos != -1 else -1, bracket_pos + 1 if bracket_pos != -1 else -1] if p > s]
-                                if candidates:
-                                        end = min(candidates)
-                                                # Ha közvetlenül utána 'EOF' áll, azt is levágjuk
-                                                        if html[end:].lstrip().startswith("EOF"):
-                                                                    end = html.find("EOF", end) + 3
-                                                                            html = html[:s] + html[end:]
-                                                                                else:
-                                                                                        # Biztonsági vágás a következő HTML tag-ig
-                                                                                                next_tag = html.find("<", s + len(start_marker))
-                                                                                                        html = html[:s] + (html[next_tag:] if next_tag != -1 else "")
-
-                                                                                                        with open("index.html", "w", encoding="utf-8") as f:
-                                                                                                            f.write(html)
-
-                                                                                                            # Service Worker cache verzió léptetése, ha van sw.js
-                                                                                                            try:
-                                                                                                                with open("sw.js", "r", encoding="utf-8") as f:
-                                                                                                                        sw = f.read()
-                                                                                                                            import re
-                                                                                                                                sw_new = re.sub(r"(CACHE_NAME\s*=\s*['\"][^'\"]*?)(\d+)(['\"])", lambda m: f"{m.group(1)}{int(m.group(2))+1}{m.group(3)}", sw)
-                                                                                                                                    if sw_new == sw and "cache" in sw.lower():
-                                                                                                                                            sw_new = sw + "\n// cache bump\n"
-                                                                                                                                                with open("sw.js", "w", encoding="utf-8") as f:
-                                                                                                                                                        f.write(sw_new)
-                                                                                                                                                            print("sw.js frissítve.")
-                                                                                                                                                            except FileNotFoundError:
-                                                                                                                                                                print("Nincs sw.js a gyökérmappában.")
-
-                                                                                                                                                                print("Maradt-e 'cat <<' az index.html-ben?:", "cat <<" in html)
-                                                                                                                                                                EOF
-
-                                                                                                                                                                git add . && git commit -m "Remove raw moneymaking command text from index.html and bump cache" && git push
-                                                                                                                                                                
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-    .item-info img {
-      width: 36px;
-      height: 36px;
-      object-fit: contain;
-    }
-    .item-name {
-      font-weight: bold;
-      color: #ffff00;
-      font-size: 1.05rem;
-    }
-    .item-prices {
-      text-align: right;
-      font-size: 0.9rem;
-    }
-    .buy-price { color: #00ff00; }
-    .sell-price { color: #ff5555; }
-    .status {
-      text-align: center;
-      color: #c0b090;
-      font-style: italic;
-    }
-    .quest-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      cursor: pointer;
-    }
-    .quest-title {
-      color: #ffff00;
-      font-weight: bold;
-      font-size: 1.1rem;
-    }
-    .quest-meta {
-      color: #c0b090;
-      font-size: 0.85rem;
-      margin-top: 4px;
-    }
-    .quest-body {
-      margin-top: 10px;
-      padding-top: 10px;
-      border-top: 1px solid #5c4e3c;
-      display: none;
-    }
-    .quest-body.open {
-      display: block;
-    }
-    .step-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-      margin-bottom: 8px;
-      color: #f5ebd6;
-      font-size: 0.95rem;
-    }
-    .step-item input[type="checkbox"] {
-      margin-top: 3px;
-      transform: scale(1.2);
-    }
-    .xp-summary {
-      background-color: #1e1811;
-      border: 1px solid #5c4e3c;
-      border-radius: 5px;
-      padding: 10px;
-      margin-bottom: 12px;
-      color: #f5ebd6;
-      font-size: 0.95rem;
-    }
-    .method-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-    .actions-count {
-      color: #00ff00;
-      font-weight: bold;
-      white-space: nowrap;
-    }
-    nav {
-      position: fixed;
-      bottom: 0;
-      width: 100%;
-      background-color: #3e3529;
-      border-top: 3px solid #5c4e3c;
-      display: flex;
-      justify-content: space-around;
-      padding: 10px 0;
-    }
-    nav button {
-      background: none;
-      border: none;
-      color: #ff981f;
-      font-weight: bold;
-      font-size: 1rem;
-      cursor: pointer;
-    }
-    nav button.active {
-      color: #ffff00;
-      text-decoration: underline;
-    }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 0 0 74px 0; background-color: #14100b; color: #f5ebd6; font-family: Arial, sans-serif; }
+    header { background-color: #241c13; border-bottom: 2px solid #5c4e3c; padding: 12px 14px; text-align: center; font-size: 1.2rem; font-weight: bold; color: #ffff00; }
+    .container { max-width: 780px; margin: 0 auto; padding: 12px; }
+    h2 { margin: 6px 0 10px 0; color: #ffff00; font-size: 1.15rem; }
+    input[type="text"], input[type="number"], select { width: 100%; padding: 10px 12px; margin-bottom: 10px; border-radius: 6px; border: 1px solid #5c4e3c; background-color: #1e1811; color: #f5ebd6; font-size: 0.95rem; }
+    .status { color: #c0b090; font-size: 0.9rem; margin: 8px 0; text-align: center; }
+    .card { background-color: #241c13; border: 1px solid #5c4e3c; border-radius: 7px; margin-bottom: 10px; overflow: hidden; }
+    .item-row { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; border-bottom: 1px solid #3a3024; }
+    .item-row:last-child { border-bottom: none; }
+    .item-name { font-weight: bold; color: #ffff00; }
+    .item-price { color: #00ff00; font-weight: bold; text-align: right; }
+    .quest-header { display: flex; align-items: center; justify-content: space-between; padding: 11px 12px; cursor: pointer; background-color: #2a2117; }
+    .quest-title { font-weight: bold; color: #ffff00; }
+    .quest-meta { color: #c0b090; font-size: 0.84rem; margin-top: 2px; }
+    .quest-body { display: none; padding: 10px 12px; border-top: 1px solid #3a3024; }
+    .quest-body.open { display: block; }
+    .step-item { display: flex; align-items: flex-start; gap: 8px; padding: 4px 0; font-size: 0.9rem; color: #f5ebd6; }
+    .calc-box { background-color: #1e1811; border: 1px solid #5c4e3c; border-radius: 6px; padding: 10px; margin-bottom: 12px; }
+    .calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    nav { position: fixed; bottom: 0; left: 0; right: 0; display: flex; background-color: #241c13; border-top: 2px solid #5c4e3c; z-index: 100; }
+    nav button { flex: 1; background: none; border: none; color: #c0b090; padding: 10px 4px; font-size: 0.82rem; cursor: pointer; }
+    nav button.active { color: #ffff00; background-color: #362a1d; font-weight: bold; }
   </style>
 </head>
 <body>
-
-  <header>
-    <h1>⚔️ OSRS Helper</h1>
-  </header>
-
+  <header>⚔️ OSRS Helper</header>
   <div class="container" id="ge-section">
-    <input type="text" id="searchInput" placeholder="Keresés a G.E.-ben (pl. Abyssal whip, Shark)..." disabled>
-    <div id="status" class="status">Tárgyak betöltése a Wikiből...</div>
-    <div id="results"></div>
+    <h2>💰 Grand Exchange Árak</h2>
+    <input type="text" id="geSearchInput" placeholder="Keresés a G.E.-ben (pl. Abyssal whip, Shark)..." />
+    <div id="ge-status" class="status">Tárgyak betöltése...</div>
+    <div id="ge-list" class="card"></div>
   </div>
-
   <div class="container" id="quests-section" style="display:none;">
-    <h2>📜 Quest Guide-ok</h2>
-    <input type="text" id="questSearchInput" placeholder="Quest keresése (pl. Cook's Assistant, Dragon Slayer)...">
+    <h2>📜 Questek</h2>
+    <input type="text" id="questSearchInput" placeholder="Quest keresése..." />
     <div id="quests-status" class="status">Questek betöltése...</div>
     <div id="quests-list"></div>
   </div>
-
   <div class="container" id="skills-section" style="display:none;">
-    <h2>🪓 Skill Training</h2>
-    <select id="skillSelect"></select>
-    <div class="grid-2">
-      <div>
-        <label for="currentLevelInput" style="font-size:0.85rem; color:#c0b090;">Jelenlegi szint (1-99)</label>
-        <input type="number" id="currentLevelInput" min="1" max="99" value="1">
+    <h2>🪓 Skillek</h2>
+    <div class="calc-box">
+      <div class="calc-grid">
+        <div><label style="font-size:0.82rem; color:#c0b090;">Jelenlegi XP</label><input type="number" id="currentXp" value="0" min="0" /></div>
+        <div><label style="font-size:0.82rem; color:#c0b090;">Cél XP</label><input type="number" id="targetXp" value="13034431" min="0" /></div>
       </div>
-      <div>
-        <label for="targetLevelInput" style="font-size:0.85rem; color:#c0b090;">Cél szint (2-99)</label>
-        <input type="number" id="targetLevelInput" min="2" max="99" value="50">
-      </div>
+      <div id="xpDiffText" style="color:#00ff00; font-size:0.9rem; font-weight:bold;">Hiányzó XP: 13,034,431</div>
     </div>
-    <div id="xpSummary" class="xp-summary">Szükséges XP kiszámítása...</div>
+    <select id="skillSelect"></select>
     <div id="skills-status" class="status">Skillek betöltése...</div>
     <div id="methods-list"></div>
   </div>
-
-  
   <div class="container" id="moneymaking-section" style="display:none;">
     <h2>💸 Moneymaking</h2>
-    <input type="text" id="mmSearchInput" placeholder="Módszer keresése (pl. Vorkath, Herb, Alch, Fungi)...">
+    <input type="text" id="mmSearchInput" placeholder="Módszer keresése (pl. Vorkath, Herb, Alch, Fungi)..." />
     <div id="mm-status" class="status">Moneymaking módszerek betöltése...</div>
     <div id="mm-list"></div>
   </div>
-
   <div class="container" id="bosses-section" style="display:none;">
     <h2>👹 Bossok (BiS & Req)</h2>
-    <input type="text" id="bossSearchInput" placeholder="Boss keresése (pl. Vorkath, Zulrah, Bandos, Raids, Hydra)...">
+    <input type="text" id="bossSearchInput" placeholder="Boss keresése (pl. Vorkath, Zulrah, Bandos, Raids, Hydra)..." />
     <div id="boss-status" class="status">Boss adatok betöltése...</div>
     <div id="boss-list"></div>
   </div>
-
   <nav>
-    <button class="active" onclick="showTab('ge', this)">💰 G.E. Árak</button>
-    <button onclick="showTab('quests', this)">📜 Questek</button>
-    <button onclick="showTab('skills', this)">🪓 Skillek</button>
-      <button onclick="showTab('moneymaking', this)">💸 GP</button>
+    <button class="active" onclick="showTab('ge', this)">💰 G.E.</button>
+    <button onclick="showTab('quests', this)">📜 Quest</button>
+    <button onclick="showTab('skills', this)">🪓 Skill</button>
+    <button onclick="showTab('moneymaking', this)">💸 GP</button>
     <button onclick="showTab('bosses', this)">👹 Boss</button>
   </nav>
-
   <script>
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('./sw.js');
-    }
-
+    let geMapping = [], latestPrices = {}, allQuests = [], allSkills = [], allMoneymaking = [], allBosses = [];
+    const savedChecks = JSON.parse(localStorage.getItem('osrs_quest_steps') || '{}');
     function showTab(tabName, btn) {
       ['ge-section', 'quests-section', 'skills-section', 'moneymaking-section', 'bosses-section'].forEach(id => {
         const el = document.getElementById(id);
@@ -279,447 +87,139 @@
       });
       document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
       if (btn) btn.classList.add('active');
-    } }
-
-    let allItems = [];
-    let latestPrices = {};
-
-    const fetchOptions = {
-      headers: {
-        'User-Agent': 'OSRSHelperApp - BeginnerProject'
-      }
-    };
-
-    async function loadOSRSData() {
-      try {
-        const [mapRes, priceRes] = await Promise.all([
-          fetch('https://prices.runescape.wiki/api/v1/osrs/mapping', fetchOptions),
-          fetch('https://prices.runescape.wiki/api/v1/osrs/latest', fetchOptions)
-        ]);
-
-        allItems = await mapRes.json();
-        const priceData = await priceRes.json();
-        latestPrices = priceData.data;
-
-        document.getElementById('status').innerText = 'Írj be egy tárgynevet a kereséshez!';
-        document.getElementById('searchInput').disabled = false;
-      } catch (error) {
-        document.getElementById('status').innerText = 'Hiba történt az adatok betöltésekor.';
-      }
     }
-
-    document.getElementById('searchInput').addEventListener('input', function(e) {
-      const query = e.target.value.toLowerCase().trim();
-      const resultsDiv = document.getElementById('results');
-      resultsDiv.innerHTML = '';
-
-      if (query.length < 2) {
-        document.getElementById('status').innerText = 'Írj be legalább 2 betűt...';
-        return;
-      }
-
-      document.getElementById('status').innerText = '';
-
-      const matches = allItems
-        .filter(item => item.name.toLowerCase().includes(query))
-        .slice(0, 20);
-
-      if (matches.length === 0) {
-        document.getElementById('status').innerText = 'Nincs ilyen tárgy.';
-        return;
-      }
-
-      matches.forEach(item => {
-        const priceInfo = latestPrices[item.id] || {};
-        const high = priceInfo.high ? priceInfo.high.toLocaleString() + ' gp' : 'Nincs adat';
-        const low = priceInfo.low ? priceInfo.low.toLocaleString() + ' gp' : 'Nincs adat';
-        const iconName = item.icon.replace(/ /g, '_');
-        const iconUrl = `https://oldschool.runescape.wiki/images/${iconName}`;
-
-        const card = document.createElement('div');
-        card.className = 'card ge-card';
-        card.innerHTML = `
-          <div class="item-info">
-            <img src="${iconUrl}" alt="${item.name}" onerror="this.style.display='none'">
-            <div>
-              <div class="item-name">${item.name}</div>
-              <div style="font-size:0.8rem; color:#c0b090;">Limit: ${item.limit || '?'}</div>
-            </div>
-          </div>
-          <div class="item-prices">
-            <div class="buy-price">Vétel: ${high}</div>
-            <div class="sell-price">Eladás: ${low}</div>
-          </div>
-        `;
-        resultsDiv.appendChild(card);
-      });
-    });
-
-    let allQuests = [];
-    const savedChecks = JSON.parse(localStorage.getItem('osrs_quest_steps') || '{}');
-
     function toggleStep(key, checked) {
       savedChecks[key] = checked;
       localStorage.setItem('osrs_quest_steps', JSON.stringify(savedChecks));
     }
-
-    function renderQuests(filterText = '') {
-      const listEl = document.getElementById('quests-list');
-      const statusEl = document.getElementById('quests-status');
-      const q = filterText.toLowerCase().trim();
+    function renderGe(filterText = '') {
+      const listEl = document.getElementById('ge-list'), statusEl = document.getElementById('ge-status');
+      const q = (filterText || '').toLowerCase().trim();
       listEl.innerHTML = '';
-
-      const filtered = allQuests.filter(quest =>
-        quest.name.toLowerCase().includes(q) ||
-        quest.difficulty.toLowerCase().includes(q)
-      );
-
-      if (filtered.length === 0) {
-        statusEl.innerText = 'Nincs találat a questek között.';
-        return;
-      }
-
+      if (!q) { statusEl.innerText = 'Írj be egy tárgynevet a kereséshez!'; return; }
+      const matches = geMapping.filter(item => (item.name || '').toLowerCase().includes(q)).slice(0, 30);
+      if (!matches.length) { statusEl.innerText = 'Nincs találat.'; return; }
       statusEl.innerText = '';
-
+      matches.forEach(item => {
+        const p = latestPrices[String(item.id)] || {};
+        const high = p.high ? p.high.toLocaleString() + ' gp' : 'N/A';
+        const row = document.createElement('div');
+        row.className = 'item-row';
+        row.innerHTML = `<div><div class="item-name">${item.name}</div><div class="quest-meta">${item.examine || ''}</div></div><div class="item-price">${high}</div>`;
+        listEl.appendChild(row);
+      });
+    }
+    async function loadGe() {
+      const statusEl = document.getElementById('ge-status');
+      try {
+        const [mapRes, priceRes] = await Promise.all([fetch('https://prices.runescape.wiki/api/v1/osrs/mapping'), fetch('https://prices.runescape.wiki/api/v1/osrs/latest')]);
+        geMapping = await mapRes.json();
+        latestPrices = (await priceRes.json()).data || {};
+        statusEl.innerText = 'Írj be egy tárgynevet a kereséshez!';
+      } catch (e) { statusEl.innerText = 'G.E. adatok nem érhetők el.'; }
+    }
+    function renderQuests(filterText = '') {
+      const listEl = document.getElementById('quests-list'), statusEl = document.getElementById('quests-status');
+      const q = (filterText || '').toLowerCase().trim();
+      listEl.innerHTML = '';
+      const filtered = allQuests.filter(quest => (quest.name || '').toLowerCase().includes(q) || (quest.difficulty || '').toLowerCase().includes(q));
+      if (!filtered.length) { statusEl.innerText = 'Nincs találat a questek között.'; return; }
+      statusEl.innerText = '';
       filtered.forEach(quest => {
         const card = document.createElement('div');
         card.className = 'card';
-
         const stepsHtml = (quest.steps || []).map((stepText, idx) => {
-          const stepKey = `${quest.id}_${idx}`;
+          const stepKey = `${quest.id || quest.name}_${idx}`;
           const isChecked = savedChecks[stepKey] ? 'checked' : '';
-          return `
-            <label class="step-item">
-              <input type="checkbox" ${isChecked} onchange="toggleStep('${stepKey}', this.checked)">
-              <span>${idx + 1}. ${stepText}</span>
-            </label>
-          `;
+          return `<label class="step-item"><input type="checkbox" ${isChecked} onchange="toggleStep('${stepKey}', this.checked)" /><span>${idx + 1}. ${stepText}</span></label>`;
         }).join('');
-
-        const reqText = quest.requirements && quest.requirements.length
-          ? quest.requirements.join(', ')
-          : 'Nincs megadva';
-
-        const rewardsText = Array.isArray(quest.rewards) && quest.rewards.length
-          ? quest.rewards.join(', ')
-          : (quest.rewards || 'Nincs megadva');
-
-        card.innerHTML = `
-          <div class="quest-header" onclick="this.nextElementSibling.classList.toggle('open')">
-            <div>
-              <div class="quest-title">${quest.name}</div>
-              <div class="quest-meta">Nehézség: ${quest.difficulty} • Hossz: ${quest.length}</div>
-            </div>
-            <span style="color:#ffff00;">▼</span>
-          </div>
-          <div class="quest-body">
-            <div style="color:#c0b090; font-size:0.9rem; margin-bottom:8px;">
-              <strong>Mi kell hozzá:</strong> ${reqText}
-            </div>
-            <div style="color:#00ff00; font-size:0.9rem; margin-bottom:12px;">
-              <strong>Jutalom:</strong> ${rewardsText}
-            </div>
-            <div style="color:#ffff00; font-size:0.9rem; font-weight:bold; margin-bottom:6px;">
-              Lépések:
-            </div>
-            ${stepsHtml}
-          </div>
-        `;
+        const reqText = Array.isArray(quest.requirements) && quest.requirements.length ? quest.requirements.join(', ') : (quest.requirements || 'Nincs megadva');
+        const rewardsText = Array.isArray(quest.rewards) && quest.rewards.length ? quest.rewards.join(', ') : (quest.rewards || 'Nincs megadva');
+        card.innerHTML = `<div class="quest-header" onclick="this.nextElementSibling.classList.toggle('open')"><div><div class="quest-title">${quest.name}</div><div class="quest-meta">Nehézség: ${quest.difficulty || '-'} • Hossz: ${quest.length || '-'}</div></div><span style="color:#ffff00;">▼</span></div><div class="quest-body"><div style="color:#c0b090; font-size:0.9rem; margin-bottom:8px;"><strong>Mi kell hozzá:</strong> ${reqText}</div><div style="color:#00ff00; font-size:0.9rem; margin-bottom:12px;"><strong>Jutalom:</strong> ${rewardsText}</div><div style="color:#ffff00; font-size:0.9rem; font-weight:bold; margin-bottom:6px;">Lépések:</div>${stepsHtml}</div>`;
         listEl.appendChild(card);
       });
     }
-
     async function loadQuests() {
-      try {
-        const res = await fetch('./quests.json');
-        allQuests = await res.json();
-        renderQuests();
-      } catch (e) {
-        document.getElementById('quests-status').innerText = 'Nem sikerült betölteni a quests.json fájlt.';
-      }
+      try { allQuests = await (await fetch('./quests.json')).json(); renderQuests(); }
+      catch (e) { document.getElementById('quests-status').innerText = 'Nem sikerült betölteni a quests.json fájlt.'; }
     }
-
-    document.getElementById('questSearchInput').addEventListener('input', function(e) {
-      renderQuests(e.target.value);
-    });
-
-    // Hivatalos OSRS XP tábla 1-99 szintig
-    function xpForLevel(level) {
-      let total = 0;
-      for (let lvl = 1; lvl < level; lvl++) {
-        total += Math.floor(lvl + 300 * Math.pow(2, lvl / 7));
-      }
-      return Math.floor(total / 4);
+    function updateXpDiff() {
+      const cur = Number(document.getElementById('currentXp').value || 0);
+      const tgt = Number(document.getElementById('targetXp').value || 0);
+      document.getElementById('xpDiffText').innerText = 'Hiányzó XP: ' + Math.max(0, tgt - cur).toLocaleString();
     }
-
-    let allSkills = [];
-
-    function renderSkills() {
-      const selectEl = document.getElementById('skillSelect');
-      const curLvl = Math.min(99, Math.max(1, parseInt(document.getElementById('currentLevelInput').value || 1, 10)));
-      const tgtLvl = Math.min(99, Math.max(curLvl, parseInt(document.getElementById('targetLevelInput').value || curLvl, 10)));
-
-      const curXp = xpForLevel(curLvl);
-      const tgtXp = xpForLevel(tgtLvl);
-      const neededXp = Math.max(0, tgtXp - curXp);
-
-      document.getElementById('xpSummary').innerHTML =
-        `<strong>Szükséges XP (${curLvl} → ${tgtLvl}):</strong> ${neededXp.toLocaleString()} XP`;
-
-      const selectedSkill = allSkills.find(s => s.id === selectEl.value) || allSkills[0];
-      const methodsEl = document.getElementById('methods-list');
-      const statusEl = document.getElementById('skills-status');
-      methodsEl.innerHTML = '';
-
-      if (!selectedSkill) {
-        statusEl.innerText = 'Nincs elérhető skill adat.';
-        return;
-      }
-
-      statusEl.innerText = '';
-
-      selectedSkill.methods.forEach(m => {
-        const unlocked = curLvl >= m.minLevel;
-        const actionsNeeded = neededXp > 0 ? Math.ceil(neededXp / m.xpPerAction) : 0;
-
+    function renderSkillMethods(skillId) {
+      const listEl = document.getElementById('methods-list');
+      listEl.innerHTML = '';
+      const skill = allSkills.find(s => s.id === skillId);
+      if (!skill) return;
+      (skill.methods || []).forEach(m => {
         const card = document.createElement('div');
         card.className = 'card';
-        card.style.opacity = unlocked ? '1' : '0.65';
-        card.innerHTML = `
-          <div class="method-row">
-            <div>
-              <div class="quest-title">${m.name}</div>
-              <div class="quest-meta">Min. szint: ${m.minLevel} ${unlocked ? '(Elérhető)' : '(Még zárolt)'} • ${m.xpPerAction} XP / akció</div>
-            </div>
-            <div class="actions-count">${actionsNeeded.toLocaleString()} db</div>
-          </div>
-          <div style="color:#f5ebd6; font-size:0.9rem; margin-top:8px;">${m.notes}</div>
-        `;
-        methodsEl.appendChild(card);
+        card.innerHTML = `<div class="item-row"><div><div class="item-name">${m.name}</div><div class="quest-meta">Min. lvl: ${m.minLevel || 1} • ${m.notes || ''}</div></div><div class="item-price">${m.xpPerAction || 0} XP</div></div>`;
+        listEl.appendChild(card);
       });
     }
-
     async function loadSkills() {
       try {
-        const res = await fetch('./skills.json');
-        allSkills = await res.json();
-        const selectEl = document.getElementById('skillSelect');
-        selectEl.innerHTML = allSkills.map(s => `<option value="${s.id}">${s.name}</option>`).join('');
-        renderSkills();
-      } catch (e) {
-        document.getElementById('skills-status').innerText = 'Nem sikerült betölteni a skills.json fájlt.';
-      }
+        allSkills = await (await fetch('./skills.json')).json();
+        const sel = document.getElementById('skillSelect');
+        sel.innerHTML = '';
+        allSkills.forEach(s => { const opt = document.createElement('option'); opt.value = s.id; opt.textContent = s.name; sel.appendChild(opt); });
+        document.getElementById('skills-status').innerText = '';
+        if (allSkills.length) renderSkillMethods(allSkills[0].id);
+      } catch (e) { document.getElementById('skills-status').innerText = 'Nem sikerült betölteni a skills.json fájlt.'; }
     }
-
-    document.getElementById('skillSelect').addEventListener('change', renderSkills);
-    document.getElementById('currentLevelInput').addEventListener('input', renderSkills);
-    document.getElementById('targetLevelInput').addEventListener('input', renderSkills);
-
-    loadOSRSData();
-    loadQuests();
-    loadSkills();
-  
-    let allMoneymaking = [];
-    let allBosses = [];
-
     function renderMoneymaking(filterText = '') {
-      const listEl = document.getElementById('mm-list');
-      const statusEl = document.getElementById('mm-status');
-      if (!listEl || !statusEl) return;
+      const listEl = document.getElementById('mm-list'), statusEl = document.getElementById('mm-status');
       const q = (filterText || '').toLowerCase().trim();
       listEl.innerHTML = '';
-
-      const filtered = allMoneymaking.filter(m =>
-        (m.name || '').toLowerCase().includes(q) ||
-        (m.category || '').toLowerCase().includes(q) ||
-        (m.requirements || []).some(r => r.toLowerCase().includes(q))
-      );
-
-      if (filtered.length === 0) {
-        statusEl.innerText = 'Nincs találat a moneymaking módszerek között.';
-        return;
-      }
+      const filtered = allMoneymaking.filter(m => (m.name || '').toLowerCase().includes(q) || (m.category || '').toLowerCase().includes(q) || (m.requirements || []).some(r => r.toLowerCase().includes(q)));
+      if (!filtered.length) { statusEl.innerText = 'Nincs találat a moneymaking módszerek között.'; return; }
       statusEl.innerText = '';
-
       filtered.forEach(m => {
-        let gpText = (typeof m.estimatedGpPerHr === 'number')
-          ? Math.round(m.estimatedGpPerHr).toLocaleString() + ' gp/óra'
-          : 'Változó';
-
-        if (m.calcType === 'nature_rune_margin') {
-          const naturePrice = (typeof latestPrices !== 'undefined' && latestPrices['561'] && latestPrices['561'].high) || 0;
-          gpText = naturePrice > 0
-            ? `Nature rune: ${naturePrice.toLocaleString()} gp/db`
-            : 'Tárgy- és Nature rune ár függő';
-        }
-
-        const reqs = (m.requirements || []).join(' • ');
+        let gpText = typeof m.estimatedGpPerHr === 'number' ? m.estimatedGpPerHr.toLocaleString() + ' gp/óra' : 'Változó';
+        if (m.calcType === 'nature_rune_margin' && latestPrices['561'] && latestPrices['561'].high) gpText = `Nature rune: ${latestPrices['561'].high.toLocaleString()} gp/db`;
         const card = document.createElement('div');
         card.className = 'card';
-        card.innerHTML = `
-          <div class="quest-header" onclick="this.nextElementSibling.classList.toggle('open')">
-            <div>
-              <div class="quest-title">${m.name}</div>
-              <div class="quest-meta">${m.category || 'Általános'}</div>
-            </div>
-            <div style="color:#00ff00; font-weight:bold; font-size:0.9rem;">${gpText}</div>
-          </div>
-          <div class="quest-body open">
-            <div style="color:#c0b090; font-size:0.9rem; margin-bottom:8px;">
-              <strong>Követelmények:</strong> ${reqs || 'Nincs megadva'}
-            </div>
-            <div style="color:#f5ebd6; font-size:0.92rem; line-height:1.45;">
-              ${m.notes || ''}
-            </div>
-          </div>
-        `;
+        card.innerHTML = `<div class="quest-header" onclick="this.nextElementSibling.classList.toggle('open')"><div><div class="quest-title">${m.name}</div><div class="quest-meta">${m.category || ''}</div></div><div class="item-price">${gpText}</div></div><div class="quest-body open"><div style="color:#c0b090; font-size:0.9rem; margin-bottom:8px;"><strong>Követelmények:</strong> ${(m.requirements || []).join(' • ')}</div><div style="color:#f5ebd6; font-size:0.92rem;">${m.notes || ''}</div></div>`;
         listEl.appendChild(card);
       });
     }
-
     async function loadMoneymaking() {
-      try {
-        const res = await fetch('./moneymaking.json');
-        allMoneymaking = await res.json();
-        renderMoneymaking();
-      } catch (e) {
-        const statusEl = document.getElementById('mm-status');
-        if (statusEl) statusEl.innerText = 'Nem sikerült betölteni a moneymaking.json fájlt.';
-      }
+      try { allMoneymaking = await (await fetch('./moneymaking.json')).json(); renderMoneymaking(); }
+      catch (e) { document.getElementById('mm-status').innerText = 'Nem sikerült betölteni a moneymaking.json fájlt.'; }
     }
-
     function renderBosses(filterText = '') {
-      const listEl = document.getElementById('boss-list');
-      const statusEl = document.getElementById('boss-status');
-      if (!listEl || !statusEl) return;
+      const listEl = document.getElementById('boss-list'), statusEl = document.getElementById('boss-status');
       const q = (filterText || '').toLowerCase().trim();
       listEl.innerHTML = '';
-
-      const filtered = allBosses.filter(b =>
-        (b.name || '').toLowerCase().includes(q) ||
-        (b.requirements || []).some(r => r.toLowerCase().includes(q)) ||
-        Object.values(b.bisGear || {}).some(g => g.toLowerCase().includes(q))
-      );
-
-      if (filtered.length === 0) {
-        statusEl.innerText = 'Nincs találat a bossok között.';
-        return;
-      }
+      const filtered = allBosses.filter(b => (b.name || '').toLowerCase().includes(q) || (b.requirements || []).some(r => r.toLowerCase().includes(q)) || Object.values(b.bisGear || {}).some(g => g.toLowerCase().includes(q)));
+      if (!filtered.length) { statusEl.innerText = 'Nincs találat a bossok között.'; return; }
       statusEl.innerText = '';
-
       filtered.forEach(b => {
         const reqHtml = (b.requirements || []).map(r => `<div class="step-item"><span>• ${r}</span></div>`).join('');
-        const gearHtml = Object.entries(b.bisGear || {}).map(([st, gt]) =>
-          `<div style="margin-bottom:6px;"><strong style="color:#ffff00; text-transform:capitalize;">${st}:</strong> <span>${gt}</span></div>`
-        ).join('');
-        const mechHtml = (b.mechanics || []).map((m, i) =>
-          `<div class="step-item"><span>${i + 1}. ${m}</span></div>`
-        ).join('');
-        const drops = (b.notableDrops || []).join(', ');
-
+        const gearHtml = Object.entries(b.bisGear || {}).map(([st, gt]) => `<div style="margin-bottom:6px;"><strong style="color:#ffff00; text-transform:capitalize;">${st}:</strong> <span>${gt}</span></div>`).join('');
+        const mechHtml = (b.mechanics || []).map((m, i) => `<div class="step-item"><span>${i + 1}. ${m}</span></div>`).join('');
         const card = document.createElement('div');
         card.className = 'card';
-        card.innerHTML = `
-          <div class="quest-header" onclick="this.nextElementSibling.classList.toggle('open')">
-            <div>
-              <div class="quest-title">${b.name}</div>
-              <div class="quest-meta">${b.combatLevel ? 'Combat lvl: ' + b.combatLevel : 'Raid / Csapat'}</div>
-            </div>
-            <span style="color:#ffff00;">▼</span>
-          </div>
-          <div class="quest-body">
-            <div style="color:#c0b090; font-size:0.9rem; margin-bottom:8px;">
-              <strong style="color:#ffff00;">Követelmények (Req):</strong>
-              ${reqHtml}
-            </div>
-            <div style="color:#f5ebd6; font-size:0.9rem; margin-bottom:10px;">
-              <strong style="color:#00ff00;">Best-in-Slot (BiS) Gear:</strong>
-              ${gearHtml}
-            </div>
-            <div style="color:#ffff00; font-weight:bold; font-size:0.9rem; margin-bottom:6px;">Mechanika és tippek:</div>
-            ${mechHtml}
-            <div style="color:#c0b090; font-size:0.88rem; margin-top:8px;">
-              <strong style="color:#ff981f;">Főbb dropok:</strong> ${drops}
-            </div>
-          </div>
-        `;
+        card.innerHTML = `<div class="quest-header" onclick="this.nextElementSibling.classList.toggle('open')"><div><div class="quest-title">${b.name}</div><div class="quest-meta">${b.combatLevel ? 'Combat lvl: ' + b.combatLevel : 'Raid / Csapat'}</div></div><span style="color:#ffff00;">▼</span></div><div class="quest-body"><div style="color:#c0b090; font-size:0.9rem; margin-bottom:8px;"><strong style="color:#ffff00;">Követelmények (Req):</strong>${reqHtml}</div><div style="color:#f5ebd6; font-size:0.9rem; margin-bottom:10px;"><strong style="color:#00ff00;">Best-in-Slot (BiS) Gear:</strong>${gearHtml}</div><div style="color:#ffff00; font-weight:bold; font-size:0.9rem; margin-bottom:6px;">Mechanika és tippek:</div>${mechHtml}<div style="color:#c0b090; font-size:0.88rem; margin-top:8px;"><strong style="color:#ff981f;">Főbb dropok:</strong> ${(b.notableDrops || []).join(', ')}</div></div>`;
         listEl.appendChild(card);
       });
     }
-
     async function loadBosses() {
-      try {
-        const res = await fetch('./bosses.json');
-        allBosses = await res.json();
-        renderBosses();
-      } catch (e) {
-        const statusEl = document.getElementById('boss-status');
-        if (statusEl) statusEl.innerText = 'Nem sikerült betölteni a bosses.json fájlt.';
-      }
+      try { allBosses = await (await fetch('./bosses.json')).json(); renderBosses(); }
+      catch (e) { document.getElementById('boss-status').innerText = 'Nem sikerült betölteni a bosses.json fájlt.'; }
     }
-
-    const mmIn = document.getElementById('mmSearchInput');
-    if (mmIn) mmIn.addEventListener('input', e => renderMoneymaking(e.target.value));
-
-    const bossIn = document.getElementById('bossSearchInput');
-    if (bossIn) bossIn.addEventListener('input', e => renderBosses(e.target.value));
-
-    loadMoneymaking();
-    loadBosses();
-
+    document.getElementById('geSearchInput').addEventListener('input', e => renderGe(e.target.value));
+    document.getElementById('questSearchInput').addEventListener('input', e => renderQuests(e.target.value));
+    document.getElementById('skillSelect').addEventListener('change', e => renderSkillMethods(e.target.value));
+    document.getElementById('currentXp').addEventListener('input', updateXpDiff);
+    document.getElementById('targetXp').addEventListener('input', updateXpDiff);
+    document.getElementById('mmSearchInput').addEventListener('input', e => renderMoneymaking(e.target.value));
+    document.getElementById('bossSearchInput').addEventListener('input', e => renderBosses(e.target.value));
+    if ('serviceWorker' in navigator) { navigator.serviceWorker.register('./sw.js').catch(() => {}); }
+    loadGe(); loadQuests(); loadSkills(); loadMoneymaking(); loadBosses();
   </script>
 </body>
 </html>
-,
-                      
-python3 - << 'EOF'
-with open("index.html", "r", encoding="utf-8") as f:
-    html = f.read()
-    
-    # Kiszedjük a 'bosses.json' és 'moneymaking.json' parancs-töredékeket, ha bárhol benne maradtak
-    markers = [
-                ]
-                
-                for start_tok, end_tok in markers:
-                    while start_tok in html:
-                            s = html.find(start_tok)
-                                    e = html.find(end_tok, s + len(start_tok))
-                                            if e != -1:
-                                                        e += len(end_tok)
-                                                                    html = html[:s] + html[e:]
-                                                                            else:
-                                                                                        break
-                                                                                        
-                                                                                        while frag in html:
-                                                                                            s = html.find(frag)
-                                                                                                prev_brace = html.rfind("}", max(0, s - 30), s)
-                                                                                                    if prev_brace != -1:
-                                                                                                            s = prev_brace
-                                                                                                                e = html.find("EOF", s + len(frag))
-                                                                                                                    if e != -1:
-                                                                                                                            html = html[:s] + html[e + 3:]
-                                                                                                                                else:
-                                                                                                                                        break
-                                                                                                                                        
-                                                                                                                                        with open("index.html", "w", encoding="utf-8") as f:
-                                                                                                                                            f.write(html)
-                                                                                                                                            
-                                                                                                                                            EOF
-                                                                                                                                            
-                                                                                                                                            git add index.html && git commit -m "Remove leaked bosses command text from index.html" && git push
-                                                                                                                                            
-                                                                                                                                          }
-                                                                                                                                                                                                                    ]
-                                                                                                                                                                                                                    EOF
-
-                                                                                                                                                                                                                    [
-                                                                                                                                                                                                                      {
-                                                                                                                                                                                                                              "name": "King Black Dragon (KBD)",
-                                                                                                                                                                                                                                      "requirements": ["Wilderness belépés (vagy KBD Lair bejárat)", "Anti-dragon shield vagy Dragonfire shield", "Antifire potion / Super antifire"],
-                                                                                                                                                                                                                                                "melee": "Dragon hunter lance / Abyssal whip + Dragon defender + Bandos / Torva + Ferocious gloves + Primordial boots + Fire/Infernal cape",
-                                                                                                                                                                                                                                                      "ranged": "Dragon hunter crossbow + Twisted buckler / Dragonfire ward + Armadyl / Masori + Anguish + Pegasian boots"
-                                                                                                                                                                                                                                                          },
-                                                                                                                                                                                                                                                              "mechanics": [
-                                                                                                                                                                                                                                                                    "Közelharcban vigyázz a taposásra és a sárkánytűzre — sose állj közvetlenül előtte védelem nélkül.",
-                                                                                                                                                                                                                                                                          "Több
-                                                                                                                                                                                                                                                                          
