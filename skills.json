@@ -1,24 +1,163 @@
 [
   {
-    "id": "woodcutting",
-    "name": "Woodcutting",
+    "id": "attack",
+    "name": "Attack",
     "methods": [
-      { "name": "Regular trees", "minLevel": 1, "xpPerAction": 25, "notes": "Kezdéshez Lumbridge / Varrock környékén." },
-      { "name": "Oak trees", "minLevel": 15, "xpPerAction": 37.5, "notes": "Gyors és egyszerű, sok helyen elérhető." },
-      { "name": "Willow trees", "minLevel": 30, "xpPerAction": 67.5, "notes": "Draynor Village-ben bank mellett kényelmes." },
-      { "name": "Teak trees", "minLevel": 35, "xpPerAction": 105, "notes": "Fossil Islandon vagy Prifddinasban nagyon jó XP." },
-      { "name": "Yew trees", "minLevel": 60, "xpPerAction": 175, "notes": "Kényelmesebb, alacsonyabb aktivitás mellett." },
-      { "name": "Redwoods", "minLevel": 90, "xpPerAction": 380, "notes": "Woodcutting Guildben (60 WC kell a belépéshez)." }
+      { "name": "Chickens / Cows (Lumbridge)", "minLevel": 1, "xpPerAction": 16, "notes": "Átlagos ütésenkénti XP az elején." },
+      { "name": "Sand Crabs / Ammonite Crabs", "minLevel": 10, "xpPerAction": 60, "notes": "AFK-barát harci edzés, alacsony védekezés mellett is jó." },
+      { "name": "Slayer tasks", "minLevel": 1, "xpPerAction": 120, "notes": "Hosszabb távon hasznos, mert Slayert is növel." },
+      { "name": "Nightmare Zone (NMZ)", "minLevel": 40, "xpPerAction": 180, "notes": "Magas és állandó harci XP-ráta." }
     ]
   },
   {
-    "id": "fishing",
-    "name": "Fishing",
+    "id": "strength",
+    "name": "Strength",
     "methods": [
-      { "name": "Shrimp / Anchovies (Net)", "minLevel": 1, "xpPerAction": 10, "notes": "Lumbridge Swamp vagy Draynor." },
-      { "name": "Fly fishing (Trout / Salmon)", "minLevel": 20, "xpPerAction": 50, "notes": "Barbarian Village-ben jó kezdeti XP." },
-      { "name": "Barbarian fishing (Leaping trout/salmon)", "minLevel": 48, "xpPerAction": 60, "notes": "Agility és Strength XP-t is ad." },
-      { "name": "Karambwans", "minLevel": 65, "xpPerAction": 50, "notes": "Gyors bankolás mellett nagyon kedvelt." }
+      { "name": "Cows / Goblins", "minLevel": 1, "xpPerAction": 18, "notes": "Gyors kezdés alacsony szinten." },
+      { "name": "Sand Crabs / Ammonite Crabs", "minLevel": 10, "xpPerAction": 65, "notes": "Kényelmes AFK módszer." },
+      { "name": "Slayer + Dragon scimitar / Abyssal bludgeon", "minLevel": 60, "xpPerAction": 135, "notes": "Erős kombó a szintlépésekhez." },
+      { "name": "Nightmare Zone (NMZ)", "minLevel": 40, "xpPerAction": 195, "notes": "Nagyon magas Strength XP-ráta." }
+    ]
+  },
+  {
+    "id": "defence",
+    "name": "Defence",
+    "methods": [
+      { "name": "Chickens / Cows (Defensive)", "minLevel": 1, "xpPerAction": 16, "notes": "Alap kezdő edzés." },
+      { "name": "Ammonite Crabs (Fossil Island)", "minLevel": 15, "xpPerAction": 60, "notes": "Alacsony kockázatú, nyugodt fejlődés." },
+      { "name": "Defensive Magic / Ranged vagy Melee Slayer", "minLevel": 30, "xpPerAction": 125, "notes": "Praktikus, ha más skillekkel együtt húzod." }
+    ]
+  },
+  {
+    "id": "hitpoints",
+    "name": "Hitpoints",
+    "methods": [
+      { "name": "Bármilyen harci edzés (Melee / Ranged / Magic)", "minLevel": 1, "xpPerAction": 13.3, "notes": "Minden 3 sebzett HP után kb. 4 Hitpoints XP jár." }
+    ]
+  },
+  {
+    "id": "ranged",
+    "name": "Ranged",
+    "methods": [
+      { "name": "Shortbow + Bronze/Iron arrows", "minLevel": 1, "xpPerAction": 20, "notes": "Kezdő távolsági harc." },
+      { "name": "Bone crossbow / Mithril darts", "minLevel": 20, "xpPerAction": 45, "notes": "Gyors és olcsó fejlődés." },
+      { "name": "Sand Crabs / Ammonite Crabs", "minLevel": 25, "xpPerAction": 75, "notes": "Egyszerű, stabil XP." },
+      { "name": "Chinchompas (MM2 tunnels)", "minLevel": 55, "xpPerAction": 350, "notes": "Kiemelkedően gyors Ranged XP, magasabb költség mellett." }
+    ]
+  },
+  {
+    "id": "prayer",
+    "name": "Prayer",
+    "methods": [
+      { "name": "Bones (Burying)", "minLevel": 1, "xpPerAction": 4.5, "notes": "Alap csontok eltemetése." },
+      { "name": "Big bones", "minLevel": 1, "xpPerAction": 15, "notes": "Kezdéshez olcsó alternatíva." },
+      { "name": "Dragon bones (Gilded Altar / Chaos Altar)", "minLevel": 1, "xpPerAction": 252, "notes": "350% oltár-szorzóval számolva (72 alap XP * 3.5)." },
+      { "name": "Superior dragon bones (Gilded Altar / Chaos Altar)", "minLevel": 70, "xpPerAction": 525, "notes": "350% oltár-szorzóval számolva (150 alap XP * 3.5)." }
+    ]
+  },
+  {
+    "id": "magic",
+    "name": "Magic",
+    "methods": [
+      { "name": "Strike / Bolt / Blast spells", "minLevel": 1, "xpPerAction": 25, "notes": "Alap támadó varázslatok." },
+      { "name": "High Level Alchemy", "minLevel": 55, "xpPerAction": 65, "notes": "65 Magic XP / alkalom, gyakran nyereséges vagy nullszaldós." },
+      { "name": "String Jewellery (Lunar)", "minLevel": 80, "xpPerAction": 83, "notes": "Kényelmes, AFK-barát módszer." },
+      { "name": "Ice Burst / Ice Barrage (MM2 tunnels)", "minLevel": 70, "xpPerAction": 240, "notes": "Nagyon gyors Magic XP több célponton." }
+    ]
+  },
+  {
+    "id": "runecraft",
+    "name": "Runecraft",
+    "methods": [
+      { "name": "Air runes", "minLevel": 1, "xpPerAction": 5, "notes": "Alap rúnakészítés." },
+      { "name": "Earth runes", "minLevel": 9, "xpPerAction": 6.5, "notes": "Kezdeti szinteken." },
+      { "name": "Guardians of the Rift (GotR)", "minLevel": 27, "xpPerAction": 160, "notes": "Népszerű minijáték, ládákat és öltözetet is ad." },
+      { "name": "Blood runes (Zeah)", "minLevel": 77, "xpPerAction": 23.8, "notes": "Nyereséges, kényelmes magas szintű módszer." }
+    ]
+  },
+  {
+    "id": "construction",
+    "name": "Construction",
+    "methods": [
+      { "name": "Crude wooden chairs", "minLevel": 1, "xpPerAction": 60, "notes": "1 Plank (2 * 30 XP) házban építve." },
+      { "name": "Oak larders", "minLevel": 33, "xpPerAction": 480, "notes": "8 Oak plank * 60 XP — klasszikus gyors módszer." },
+      { "name": "Mahogany tables", "minLevel": 52, "xpPerAction": 840, "notes": "6 Mahogany plank * 140 XP — nagyon gyors haladás." }
+    ]
+  },
+  {
+    "id": "agility",
+    "name": "Agility",
+    "methods": [
+      { "name": "Draynor Village Rooftop Course", "minLevel": 10, "xpPerAction": 120, "notes": "Teljes kör átlagos XP-je (Mark of Grace-t is ad)." },
+      { "name": "Al Kharid Rooftop Course", "minLevel": 20, "xpPerAction": 180, "notes": "Teljes kör átlagos XP-je." },
+      { "name": "Varrock Rooftop Course", "minLevel": 30, "xpPerAction": 238, "notes": "Teljes kör átlagos XP-je." },
+      { "name": "Canifis Rooftop Course", "minLevel": 40, "xpPerAction": 240, "notes": "Nagyon népszerű a Mark of Grace gyűjtés miatt." },
+      { "name": "Seers' Village Rooftop Course", "minLevel": 60, "xpPerAction": 570, "notes": "Kandarin Hard diary-vel még jobb." },
+      { "name": "Pollnivneach Rooftop Course", "minLevel": 70, "xpPerAction": 890, "notes": "Teljes kör átlagos XP-je." },
+      { "name": "Rellekka Rooftop Course", "minLevel": 80, "xpPerAction": 780, "notes": "Teljes kör átlagos XP-je." },
+      { "name": "Ardougne Rooftop Course", "minLevel": 90, "xpPerAction": 793, "notes": "Legjobb rooftop pálya a legtöbb Mark of Grace-szel." }
+    ]
+  },
+  {
+    "id": "herblore",
+    "name": "Herblore",
+    "methods": [
+      { "name": "Attack potion (Guam + Eye of newt)", "minLevel": 3, "xpPerAction": 25, "notes": "Druidic Ritual után elérhető." },
+      { "name": "Prayer potion (Ranarr + Snape grass)", "minLevel": 38, "xpPerAction": 87.5, "notes": "Gyakran használt főzet." },
+      { "name": "Super restore (Red spiders' eggs)", "minLevel": 63, "xpPerAction": 142.5, "notes": "Magasabb szintű klasszikus bájital." },
+      { "name": "Super combat potion", "minLevel": 90, "xpPerAction": 150, "notes": "Erős főzet magas szinteken." }
+    ]
+  },
+  {
+    "id": "thieving",
+    "name": "Thieving",
+    "methods": [
+      { "name": "Men / Women (Pickpocket)", "minLevel": 1, "xpPerAction": 8, "notes": "Egyszerű kezdés Lumbridge-ben vagy máshol." },
+      { "name": "Cake stall (Ardougne)", "minLevel": 5, "xpPerAction": 16, "notes": "Gyors kezdő módszer, ételt is ad." },
+      { "name": "Fruit stalls (Hosidius)", "minLevel": 25, "xpPerAction": 28.5, "notes": "Gyümölcsök lopása." },
+      { "name": "Master Farmer (Pickpocket)", "minLevel": 38, "xpPerAction": 43, "notes": "Magokat ad (Farminghoz hasznos)." },
+      { "name": "Ardougne Knight (Pickpocket)", "minLevel": 55, "xpPerAction": 84.3, "notes": "Ardougne Medium diary-vel és Rogues' outfit-tel nagyon népszerű." }
+    ]
+  },
+  {
+    "id": "crafting",
+    "name": "Crafting",
+    "methods": [
+      { "name": "Leather gloves / boots", "minLevel": 1, "xpPerAction": 13.8, "notes": "Alap bőr megmunkálás." },
+      { "name": "Glassblowing (Molten glass)", "minLevel": 1, "xpPerAction": 17.5, "notes": "Gyors és egyszerű tárgyfújás." },
+      { "name": "Sapphire rings / necklaces", "minLevel": 20, "xpPerAction": 50, "notes": "Alap drágaköves ékszerek." },
+      { "name": "Dragonhide bodies (Green/Blue/Red/Black)", "minLevel": 63, "xpPerAction": 186, "notes": "Gyors XP, de drágább alapanyaggal." }
+    ]
+  },
+  {
+    "id": "fletching",
+    "name": "Fletching",
+    "methods": [
+      { "name": "Arrow shafts (Logs)", "minLevel": 1, "xpPerAction": 5, "notes": "15 darabot készít rönkönként (összesen 75 XP / log)." },
+      { "name": "Oak longbows (u)", "minLevel": 20, "xpPerAction": 25, "notes": "Faragás kés segítségével." },
+      { "name": "Willow longbows (u)", "minLevel": 35, "xpPerAction": 41.5, "notes": "Gyakran használt átmeneti szint." },
+      { "name": "Maple longbows (u)", "minLevel": 50, "xpPerAction": 58.3, "notes": "Jó tempó a magasabb íjak előtt." },
+      { "name": "Yew longbows (u)", "minLevel": 65, "xpPerAction": 75, "notes": "Klasszikus fletching módszer." },
+      { "name": "Magic longbows (u)", "minLevel": 80, "xpPerAction": 91.5, "notes": "Magas szintű faragás." }
+    ]
+  },
+  {
+    "id": "slayer",
+    "name": "Slayer",
+    "methods": [
+      { "name": "Turael / Vannaka / Chaeldar / Duradel feladatok", "minLevel": 1, "xpPerAction": 350, "notes": "Átlagos becsült XP egy teljesebb taskra (a szörnyek HP-jától függ)." }
+    ]
+  },
+  {
+    "id": "hunter",
+    "name": "Hunter",
+    "methods": [
+      { "name": "Crimson swifts (Bird snares)", "minLevel": 1, "xpPerAction": 34, "notes": "Kezdő csapdázás." },
+      { "name": "Copper longtails", "minLevel": 9, "xpPerAction": 45, "notes": "Gyors átmeneti csapda." },
+      { "name": "Tropical wagtails", "minLevel": 19, "xpPerAction": 95.2, "notes": "Jó szintemelkedés." },
+      { "name": "Falconry (Kebbits)", "minLevel": 43, "xpPerAction": 103, "notes": "Spotted/Dark kebbit vadászat." },
+      { "name": "Red salamanders", "minLevel": 59, "xpPerAction": 152, "notes": "Gyors haladás közepes/magas szinten." },
+      { "name": "Black salamanders", "minLevel": 67, "xpPerAction": 224, "notes": "Magas XP-ráta." }
     ]
   },
   {
@@ -29,6 +168,27 @@
       { "name": "Iron ore (Powermining)", "minLevel": 15, "xpPerAction": 35, "notes": "Gyors XP, ha kidobálod az érceket." },
       { "name": "Motherlode Mine", "minLevel": 30, "xpPerAction": 60, "notes": "Pay-dirt bányászat, jó a haladáshoz." },
       { "name": "Granite (3-tick)", "minLevel": 45, "xpPerAction": 50, "notes": "Nagyon magas XP-ráta haladóknak." }
+    ]
+  },
+  {
+    "id": "smithing",
+    "name": "Smithing",
+    "methods": [
+      { "name": "Bronze bars (Smelting)", "minLevel": 1, "xpPerAction": 6.2, "notes": "1 Copper + 1 Tin ore olvasztása kemencében." },
+      { "name": "Iron bars (Smelting)", "minLevel": 15, "xpPerAction": 12.5, "notes": "50% eséllyel sikerül (Forging ringgel 100%)." },
+      { "name": "Cannonballs", "minLevel": 35, "xpPerAction": 25.6, "notes": "Steel bar + Ammo mould (Dwarf Cannon quest után)." },
+      { "name": "Gold bars (Goldsmith gauntlets)", "minLevel": 40, "xpPerAction": 56.2, "notes": "Kesztyűvel kiemelkedően gyors Smithing XP." },
+      { "name": "Giants' Foundry", "minLevel": 15, "xpPerAction": 150, "notes": "Átlagosan erős minijáték-módszer, fémötvözetektől függően." }
+    ]
+  },
+  {
+    "id": "fishing",
+    "name": "Fishing",
+    "methods": [
+      { "name": "Shrimp / Anchovies (Net)", "minLevel": 1, "xpPerAction": 10, "notes": "Lumbridge Swamp vagy Draynor." },
+      { "name": "Fly fishing (Trout / Salmon)", "minLevel": 20, "xpPerAction": 50, "notes": "Barbarian Village-ben jó kezdeti XP." },
+      { "name": "Barbarian fishing (Leaping trout/salmon)", "minLevel": 48, "xpPerAction": 60, "notes": "Agility és Strength XP-t is ad." },
+      { "name": "Karambwans", "minLevel": 65, "xpPerAction": 50, "notes": "Gyors bankolás mellett nagyon kedvelt." }
     ]
   },
   {
@@ -57,61 +217,24 @@
     ]
   },
   {
-    "id": "fletching",
-    "name": "Fletching",
+    "id": "woodcutting",
+    "name": "Woodcutting",
     "methods": [
-      { "name": "Arrow shafts (Logs)", "minLevel": 1, "xpPerAction": 5, "notes": "15 darabot készít rönkönként (összesen 75 XP / log)." },
-      { "name": "Oak longbows (u)", "minLevel": 20, "xpPerAction": 25, "notes": "Faragás kés segítségével." },
-      { "name": "Willow longbows (u)", "minLevel": 35, "xpPerAction": 41.5, "notes": "Gyakran használt átmeneti szint." },
-      { "name": "Maple longbows (u)", "minLevel": 50, "xpPerAction": 58.3, "notes": "Jó tempó a magasabb íjak előtt." },
-      { "name": "Yew longbows (u)", "minLevel": 65, "xpPerAction": 75, "notes": "Klasszikus fletching módszer." },
-      { "name": "Magic longbows (u)", "minLevel": 80, "xpPerAction": 91.5, "notes": "Magas szintű faragás." }
+      { "name": "Regular trees", "minLevel": 1, "xpPerAction": 25, "notes": "Kezdéshez Lumbridge / Varrock környékén." },
+      { "name": "Oak trees", "minLevel": 15, "xpPerAction": 37.5, "notes": "Gyors és egyszerű, sok helyen elérhető." },
+      { "name": "Willow trees", "minLevel": 30, "xpPerAction": 67.5, "notes": "Draynor Village-ben bank mellett kényelmes." },
+      { "name": "Teak trees", "minLevel": 35, "xpPerAction": 105, "notes": "Fossil Islandon vagy Prifddinasban nagyon jó XP." },
+      { "name": "Yew trees", "minLevel": 60, "xpPerAction": 175, "notes": "Kényelmesebb, alacsonyabb aktivitás mellett." },
+      { "name": "Redwoods", "minLevel": 90, "xpPerAction": 380, "notes": "Woodcutting Guildben (60 WC kell a belépéshez)." }
     ]
   },
   {
-    "id": "smithing",
-    "name": "Smithing",
+    "id": "farming",
+    "name": "Farming",
     "methods": [
-      { "name": "Bronze bars (Smelting)", "minLevel": 1, "xpPerAction": 6.2, "notes": "1 Copper + 1 Tin ore olvasztása kemencében." },
-      { "name": "Iron bars (Smelting)", "minLevel": 15, "xpPerAction": 12.5, "notes": "50% eséllyel sikerül (Forging ringgel 100%)." },
-      { "name": "Cannonballs", "minLevel": 35, "xpPerAction": 25.6, "notes": "Steel bar + Ammo mould (Dwarf Cannon quest után)." },
-      { "name": "Gold bars (Goldsmith gauntlets)", "minLevel": 40, "xpPerAction": 56.2, "notes": "Kesztyűvel kiemelkedően gyors Smithing XP." },
-      { "name": "Giants' Foundry", "minLevel": 15, "xpPerAction": 150, "notes": "Átlagosan erős minijáték-módszer, fémötvözetektől függően." }
-    ]
-  },
-  {
-    "id": "agility",
-    "name": "Agility",
-    "methods": [
-      { "name": "Draynor Village Rooftop Course", "minLevel": 10, "xpPerAction": 120, "notes": "Teljes kör átlagos XP-je (Mark of Grace-t is ad)." },
-      { "name": "Al Kharid Rooftop Course", "minLevel": 20, "xpPerAction": 180, "notes": "Teljes kör átlagos XP-je." },
-      { "name": "Varrock Rooftop Course", "minLevel": 30, "xpPerAction": 238, "notes": "Teljes kör átlagos XP-je." },
-      { "name": "Canifis Rooftop Course", "minLevel": 40, "xpPerAction": 240, "notes": "Nagyon népszerű a Mark of Grace gyűjtés miatt." },
-      { "name": "Seers' Village Rooftop Course", "minLevel": 60, "xpPerAction": 570, "notes": "Kandarin Hard diary-vel még jobb." },
-      { "name": "Pollnivneach Rooftop Course", "minLevel": 70, "xpPerAction": 890, "notes": "Teljes kör átlagos XP-je." },
-      { "name": "Rellekka Rooftop Course", "minLevel": 80, "xpPerAction": 780, "notes": "Teljes kör átlagos XP-je." },
-      { "name": "Ardougne Rooftop Course", "minLevel": 90, "xpPerAction": 793, "notes": "Legjobb rooftop pálya a legtöbb Mark of Grace-szel." }
-    ]
-  },
-  {
-    "id": "thieving",
-    "name": "Thieving",
-    "methods": [
-      { "name": "Men / Women (Pickpocket)", "minLevel": 1, "xpPerAction": 8, "notes": "Egyszerű kezdés Lumbridge-ben vagy máshol." },
-      { "name": "Cake stall (Ardougne)", "minLevel": 5, "xpPerAction": 16, "notes": "Gyors kezdő módszer, ételt is ad." },
-      { "name": "Master Farmer (Pickpocket)", "minLevel": 38, "xpPerAction": 43, "notes": "Magokat ad (Farminghoz hasznos)." },
-      { "name": "Fruit stalls (Hosidius)", "minLevel": 25, "xpPerAction": 28.5, "notes": "Gyümölcsök lopása." },
-      { "name": "Ardougne Knight (Pickpocket)", "minLevel": 55, "xpPerAction": 84.3, "notes": "Ardougne Medium diary-vel és Rogues' outfit-tel nagyon népszerű." }
-    ]
-  },
-  {
-    "id": "crafting",
-    "name": "Crafting",
-    "methods": [
-      { "name": "Leather gloves / boots", "minLevel": 1, "xpPerAction": 13.8, "notes": "Alap bőr megmunkálás." },
-      { "name": "Glassblowing (Molten glass)", "minLevel": 1, "xpPerAction": 17.5, "notes": "Gyors és egyszerű tárgyfújás." },
-      { "name": "Sapphire rings / necklaces", "minLevel": 20, "xpPerAction": 50, "notes": "Alap drágaköves ékszerek." },
-      { "name": "Dragonhide bodies (Green/Blue/Red/Black)", "minLevel": 63, "xpPerAction": 186, "notes": "Gyors XP, de drágább alapanyaggal." }
+      { "name": "Potatoes / Onions / Cabbages (Allotment)", "minLevel": 1, "xpPerAction": 12, "notes": "Alap veteményes." },
+      { "name": "Oak / Willow / Maple / Yew / Magic trees", "minLevel": 15, "xpPerAction": 467, "notes": "Napi fa-körök (fa-típustól függően jelentős XP)." },
+      { "name": "Ranarr / Snapdragon / Torstol herb runs", "minLevel": 32, "xpPerAction": 120, "notes": "Gyakran profitábilis, rendszeres körökkel." }
     ]
   }
 ]
