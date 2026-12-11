@@ -4,7 +4,12 @@
     "name": "Cook's Assistant",
     "difficulty": "Novice",
     "length": "Short",
-    "requirements": ["Nincs skillkövetelmény", "1 Bucket of milk", "1 Pot of flour", "1 Egg"],
+    "requirements": [
+      "Nincs skillkövetelmény",
+      "1 Bucket of milk",
+      "1 Pot of flour",
+      "1 Egg"
+    ],
     "steps": [
       "Beszélj Cook-kal a Lumbridge Castle konyhájában, és fogadd el a küldetést.",
       "Szerezz be egy vödör tejet (Bucket of milk) a Lumbridge-i tehenészettől.",
@@ -18,7 +23,10 @@
     "name": "Romeo & Juliet",
     "difficulty": "Novice",
     "length": "Short",
-    "requirements": ["Nincs skillkövetelmény", "Cadava berries"],
+    "requirements": [
+      "Nincs skillkövetelmény",
+      "Cadava berries"
+    ],
     "steps": [
       "Beszélj Romeóval Varrock főterén.",
       "Menj el Juliethez a Varrocktól délnyugatra lévő házhoz.",
@@ -32,7 +40,11 @@
     "name": "Demon Slayer",
     "difficulty": "Novice",
     "length": "Medium",
-    "requirements": ["25 coins", "Silverlight / harci felszerelés", "Delrith legyőzése"],
+    "requirements": [
+      "25 coins",
+      "Silverlight / harci felszerelés",
+      "Delrith legyőzése"
+    ],
     "steps": [
       "Beszélj Gypsy Arisszal Varrock főterén.",
       "Keresd meg Captain Rovint a Varrock Castle emeletén, majd beszélj Sir Prysin-nel a földszinten.",
@@ -45,7 +57,12 @@
     "name": "Imp Catcher",
     "difficulty": "Novice",
     "length": "Short",
-    "requirements": ["1 Red bead", "1 Yellow bead", "1 Black bead", "1 White bead"],
+    "requirements": [
+      "1 Red bead",
+      "1 Yellow bead",
+      "1 Black bead",
+      "1 White bead"
+    ],
     "steps": [
       "Beszélj Wizard Mizgog-gal a Wizards' Tower legfelső szintjén.",
       "Szerezd meg a négy különböző színű gyöngyöt (piros, sárga, fekete, fehér) imp-ektől vagy a G.E.-ből.",
@@ -57,7 +74,9 @@
     "name": "Rune Mysteries",
     "difficulty": "Novice",
     "length": "Short",
-    "requirements": ["Nincs skillkövetelmény"],
+    "requirements": [
+      "Nincs skillkövetelmény"
+    ],
     "steps": [
       "Beszélj Duke Horacio-val a Lumbridge Castle emeletén, és vedd át az Air talisman-t.",
       "Vidd el a talizmánt Sedridor-nak a Wizards' Tower pincéjébe.",
@@ -70,7 +89,13 @@
     "name": "Waterfall Quest",
     "difficulty": "Intermediate",
     "length": "Medium",
-    "requirements": ["Harc/átjutás magas szintű ellenfelek mellett", "Rope", "6 Air runes", "6 Water runes", "6 Earth runes"],
+    "requirements": [
+      "Harc/átjutás magas szintű ellenfelek mellett",
+      "Rope",
+      "6 Air runes",
+      "6 Water runes",
+      "6 Earth runes"
+    ],
     "steps": [
       "Beszélj Almera-val a Baxtorian Falls-tól délre lévő házban.",
       "Menj át a sziklákon a Baxtorian Falls szigetére, és beszélj Hudon-nal.",
@@ -84,7 +109,11 @@
     "name": "Tree Gnome Village",
     "difficulty": "Intermediate",
     "length": "Medium",
-    "requirements": ["180 coins", "Commander Montai kiszabadítása", "Khazard warlord legyőzése"],
+    "requirements": [
+      "180 coins",
+      "Commander Montai kiszabadítása",
+      "Khazard warlord legyőzése"
+    ],
     "steps": [
       "Beszélj King Bolrennel a Tree Gnome Village-ben.",
       "Szerezd meg a három számozott golyót (1, 2, 3) a labirintusban, és add át a őröknek a bejutáshoz.",
@@ -97,13 +126,2246 @@
     "name": "Dragon Slayer",
     "difficulty": "Experienced",
     "length": "Long",
-    "requirements": ["32 Quest Points", "Elvarg legyőzése", "Anti-dragon shield", "3 Steel nails", "1 Plank", "90 coins"],
+    "requirements": [
+      "32 Quest Points",
+      "Elvarg legyőzése",
+      "Anti-dragon shield",
+      "3 Steel nails",
+      "1 Plank",
+      "90 coins"
+    ],
     "steps": [
       "Beszélj Oziach-hal Edgeville-től nyugatra a parton.",
       "Menj a Guildmasterhez a Champions' Guildben, és szerezd meg a térkép 3 darabját.",
       "Beszélj a Draynor Village-i varázslóval (Aggie / Ned / Oracle lépései a térképdarabokhoz).",
       "Szerezz egy hajót Port Sarimban, és javítsd meg a lyukat (3 Steel nails, 1 Plank, Hammer).",
       "Vedd fel az Anti-dragon shieldet, utazz Crandorra, és győzd le Elvargot."
+    ]
+  },
+  {
+    "id": "black-knights-fortress",
+    "name": "Black Knights' Fortress",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Black Knights' Fortress' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "cooks-assistant",
+    "name": "Cook's Assistant",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Cook's Assistant' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "dorics-quest",
+    "name": "Doric's Quest",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Doric's Quest' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "ernest-the-chicken",
+    "name": "Ernest the Chicken",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Ernest the Chicken' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "goblin-diplomacy",
+    "name": "Goblin Diplomacy",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Goblin Diplomacy' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-knights-sword",
+    "name": "The Knight's Sword",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Knight's Sword' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "misthalin-mystery",
+    "name": "Misthalin Mystery",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Misthalin Mystery' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "pirates-treasure",
+    "name": "Pirate's Treasure",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Pirate's Treasure' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "prince-ali-rescue",
+    "name": "Prince Ali Rescue",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Prince Ali Rescue' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-restless-ghost",
+    "name": "The Restless Ghost",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Restless Ghost' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "sheep-shearer",
+    "name": "Sheep Shearer",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Sheep Shearer' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "shield-of-arrav",
+    "name": "Shield of Arrav",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Shield of Arrav' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "vampyre-slayer",
+    "name": "Vampyre Slayer",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Vampyre Slayer' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "witchs-potion",
+    "name": "Witch's Potion",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Witch's Potion' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "x-marks-the-spot",
+    "name": "X Marks the Spot",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'X Marks the Spot' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "below-ice-mountain",
+    "name": "Below Ice Mountain",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Below Ice Mountain' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "getting-ahead",
+    "name": "Getting Ahead",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Getting Ahead' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-corsair-curse",
+    "name": "The Corsair Curse",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Corsair Curse' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "a-kingdom-divided",
+    "name": "A Kingdom Divided",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'A Kingdom Divided' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "a-night-at-the-theatre",
+    "name": "A Night at the Theatre",
+    "difficulty": "Master",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'A Night at the Theatre' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "a-porcine-of-interest",
+    "name": "A Porcine of Interest",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'A Porcine of Interest' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "a-souls-bane",
+    "name": "A Soul's Bane",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'A Soul's Bane' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "a-tail-of-two-cats",
+    "name": "A Tail of Two Cats",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'A Tail of Two Cats' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "a-taste-of-hope",
+    "name": "A Taste of Hope",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'A Taste of Hope' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "animal-magnetism",
+    "name": "Animal Magnetism",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Animal Magnetism' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "another-slice-of-ham",
+    "name": "Another Slice of H.A.M.",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Another Slice of H.A.M.' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "between-a-rock",
+    "name": "Between a Rock...",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Between a Rock...' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "big-chompy-bird-hunting",
+    "name": "Big Chompy Bird Hunting",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Big Chompy Bird Hunting' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "biohazard",
+    "name": "Biohazard",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Biohazard' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "bone-voyage",
+    "name": "Bone Voyage",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Bone Voyage' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "cabin-fever",
+    "name": "Cabin Fever",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Cabin Fever' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "children-of-the-sun",
+    "name": "Children of the Sun",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Children of the Sun' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "clock-tower",
+    "name": "Clock Tower",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Clock Tower' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "cold-war",
+    "name": "Cold War",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Cold War' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "contact",
+    "name": "Contact!",
+    "difficulty": "Master",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Contact!' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "creature-of-fenkenstrain",
+    "name": "Creature of Fenkenstrain",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Creature of Fenkenstrain' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "darkness-of-hallowvale",
+    "name": "Darkness of Hallowvale",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Darkness of Hallowvale' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "death-on-the-isle",
+    "name": "Death on the Isle",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Death on the Isle' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "death-to-the-dorgeshuun",
+    "name": "Death to the Dorgeshuun",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Death to the Dorgeshuun' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "death-plateau",
+    "name": "Death Plateau",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Death Plateau' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "defender-of-varrock",
+    "name": "Defender of Varrock",
+    "difficulty": "Intermediate",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Defender of Varrock' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "desert-treasure-i",
+    "name": "Desert Treasure I",
+    "difficulty": "Master",
+    "length": "Very Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Desert Treasure I' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "desert-treasure-ii-the-fallen-empire",
+    "name": "Desert Treasure II - The Fallen Empire",
+    "difficulty": "Grandmaster",
+    "length": "Very Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Desert Treasure II - The Fallen Empire' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "devious-minds",
+    "name": "Devious Minds",
+    "difficulty": "Experienced",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Devious Minds' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "dig-site",
+    "name": "Dig Site",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Dig Site' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "dragon-slayer-ii",
+    "name": "Dragon Slayer II",
+    "difficulty": "Grandmaster",
+    "length": "Very Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Dragon Slayer II' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "dream-mentor",
+    "name": "Dream Mentor",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Dream Mentor' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "druidic-ritual",
+    "name": "Druidic Ritual",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Druidic Ritual' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "dwarf-cannon",
+    "name": "Dwarf Cannon",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Dwarf Cannon' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "eadgars-ruse",
+    "name": "Eadgar's Ruse",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Eadgar's Ruse' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "eagles-peak",
+    "name": "Eagles' Peak",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Eagles' Peak' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "elemental-workshop-i",
+    "name": "Elemental Workshop I",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Elemental Workshop I' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "elemental-workshop-ii",
+    "name": "Elemental Workshop II",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Elemental Workshop II' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "enakhras-lament",
+    "name": "Enakhra's Lament",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Enakhra's Lament' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "enlightened-journey",
+    "name": "Enlightened Journey",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Enlightened Journey' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-eyes-of-glouphrie",
+    "name": "The Eyes of Glouphrie",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Eyes of Glouphrie' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "fairytale-i-growing-pains",
+    "name": "Fairytale I - Growing Pains",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Fairytale I - Growing Pains' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "fairytale-ii-cure-a-queen",
+    "name": "Fairytale II - Cure a Queen",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Fairytale II - Cure a Queen' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "family-crest",
+    "name": "Family Crest",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Family Crest' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "fight-arena",
+    "name": "Fight Arena",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Fight Arena' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "fishing-contest",
+    "name": "Fishing Contest",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Fishing Contest' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "forgettable-tale",
+    "name": "Forgettable Tale...",
+    "difficulty": "Intermediate",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Forgettable Tale...' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-garden-of-death",
+    "name": "The Garden of Death",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Garden of Death' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-fremennik-exiles",
+    "name": "The Fremennik Exiles",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Fremennik Exiles' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-fremennik-isles",
+    "name": "The Fremennik Isles",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Fremennik Isles' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-fremennik-trials",
+    "name": "The Fremennik Trials",
+    "difficulty": "Intermediate",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Fremennik Trials' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "garden-of-tranquillity",
+    "name": "Garden of Tranquillity",
+    "difficulty": "Intermediate",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Garden of Tranquillity' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "gertrudes-cat",
+    "name": "Gertrude's Cat",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Gertrude's Cat' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "ghosts-ahoy",
+    "name": "Ghosts Ahoy",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Ghosts Ahoy' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-giant-dwarf",
+    "name": "The Giant Dwarf",
+    "difficulty": "Intermediate",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Giant Dwarf' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-great-brain-robbery",
+    "name": "The Great Brain Robbery",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Great Brain Robbery' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "grim-tales",
+    "name": "Grim Tales",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Grim Tales' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-hand-in-the-sand",
+    "name": "The Hand in the Sand",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Hand in the Sand' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "haunted-mine",
+    "name": "Haunted Mine",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Haunted Mine' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "hazeel-cult",
+    "name": "Hazeel Cult",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Hazeel Cult' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "heroes-quest",
+    "name": "Heroes' Quest",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Heroes' Quest' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "holy-grail",
+    "name": "Holy Grail",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Holy Grail' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "horror-from-the-deep",
+    "name": "Horror from the Deep",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Horror from the Deep' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "icthlarins-little-helper",
+    "name": "Icthlarin's Little Helper",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Icthlarin's Little Helper' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "in-aid-of-the-myreque",
+    "name": "In Aid of the Myreque",
+    "difficulty": "Intermediate",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'In Aid of the Myreque' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "in-search-of-the-myreque",
+    "name": "In Search of the Myreque",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'In Search of the Myreque' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "jungle-potion",
+    "name": "Jungle Potion",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Jungle Potion' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "kings-ransom",
+    "name": "King's Ransom",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'King's Ransom' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "land-of-the-goblins",
+    "name": "Land of the Goblins",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Land of the Goblins' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "legends-quest",
+    "name": "Legends' Quest",
+    "difficulty": "Master",
+    "length": "Very Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Legends' Quest' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "lost-city",
+    "name": "Lost City",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Lost City' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-lost-tribe",
+    "name": "The Lost Tribe",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Lost Tribe' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "lunar-diplomacy",
+    "name": "Lunar Diplomacy",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Lunar Diplomacy' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "making-friends-with-my-arm",
+    "name": "Making Friends with My Arm",
+    "difficulty": "Master",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Making Friends with My Arm' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "making-history",
+    "name": "Making History",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Making History' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "meat-and-greet",
+    "name": "Meat and Greet",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Meat and Greet' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "merlins-crystal",
+    "name": "Merlin's Crystal",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Merlin's Crystal' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "monks-friend",
+    "name": "Monk's Friend",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Monk's Friend' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "monkey-madness-i",
+    "name": "Monkey Madness I",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Monkey Madness I' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "monkey-madness-ii",
+    "name": "Monkey Madness II",
+    "difficulty": "Grandmaster",
+    "length": "Very Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Monkey Madness II' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "mountain-daughter",
+    "name": "Mountain Daughter",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Mountain Daughter' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "mournings-end-part-i",
+    "name": "Mourning's End Part I",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Mourning's End Part I' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "mournings-end-part-ii",
+    "name": "Mourning's End Part II",
+    "difficulty": "Experienced",
+    "length": "Very Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Mourning's End Part II' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "murder-mystery",
+    "name": "Murder Mystery",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Murder Mystery' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "my-arms-big-adventure",
+    "name": "My Arm's Big Adventure",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'My Arm's Big Adventure' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "nature-spirit",
+    "name": "Nature Spirit",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Nature Spirit' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "nightmare-zone",
+    "name": "Nightmare Zone",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Nightmare Zone' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "observatory-quest",
+    "name": "Observatory Quest",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Observatory Quest' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "olafs-quest",
+    "name": "Olaf's Quest",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Olaf's Quest' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "one-small-favour",
+    "name": "One Small Favour",
+    "difficulty": "Experienced",
+    "length": "Very Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'One Small Favour' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "path-of-glouphrie",
+    "name": "Path of Glouphrie",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Path of Glouphrie' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "perilous-moons",
+    "name": "Perilous Moons",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Perilous Moons' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "plague-city",
+    "name": "Plague City",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Plague City' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "priest-in-peril",
+    "name": "Priest in Peril",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Priest in Peril' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "rag-and-bone-man-i",
+    "name": "Rag and Bone Man I",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Rag and Bone Man I' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "rag-and-bone-man-ii",
+    "name": "Rag and Bone Man II",
+    "difficulty": "Intermediate",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Rag and Bone Man II' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "ratcatchers",
+    "name": "Ratcatchers",
+    "difficulty": "Intermediate",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Ratcatchers' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "recipe-for-disaster",
+    "name": "Recipe for Disaster",
+    "difficulty": "Special",
+    "length": "Very Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Recipe for Disaster' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "recruitment-drive",
+    "name": "Recruitment Drive",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Recruitment Drive' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "regicide",
+    "name": "Regicide",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Regicide' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "roving-elves",
+    "name": "Roving Elves",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Roving Elves' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "royal-trouble",
+    "name": "Royal Trouble",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Royal Trouble' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "rum-deal",
+    "name": "Rum Deal",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Rum Deal' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "scorpion-catcher",
+    "name": "Scorpion Catcher",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Scorpion Catcher' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "sea-slug",
+    "name": "Sea Slug",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Sea Slug' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "secrets-of-the-north",
+    "name": "Secrets of the North",
+    "difficulty": "Master",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Secrets of the North' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "shades-of-mortton",
+    "name": "Shades of Mort'ton",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Shades of Mort'ton' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "shadow-of-the-storm",
+    "name": "Shadow of the Storm",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Shadow of the Storm' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "sheep-herder",
+    "name": "Sheep Herder",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Sheep Herder' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "shilo-village",
+    "name": "Shilo Village",
+    "difficulty": "Intermediate",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Shilo Village' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "sins-of-the-father",
+    "name": "Sins of the Father",
+    "difficulty": "Master",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Sins of the Father' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "sleeping-giants",
+    "name": "Sleeping Giants",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Sleeping Giants' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "slug-menace",
+    "name": "Slug Menace",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Slug Menace' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "song-of-the-elves",
+    "name": "Song of the Elves",
+    "difficulty": "Grandmaster",
+    "length": "Very Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Song of the Elves' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "spirits-of-the-elid",
+    "name": "Spirits of the Elid",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Spirits of the Elid' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "swan-song",
+    "name": "Swan Song",
+    "difficulty": "Master",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Swan Song' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "tears-of-guthix",
+    "name": "Tears of Guthix",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Tears of Guthix' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "temple-of-ikov",
+    "name": "Temple of Ikov",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Temple of Ikov' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "temple-of-the-eye",
+    "name": "Temple of the Eye",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Temple of the Eye' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-ascent-of-arceuus",
+    "name": "The Ascent of Arceuus",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Ascent of Arceuus' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-depths-of-despair",
+    "name": "The Depths of Despair",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Depths of Despair' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-forsaken-tower",
+    "name": "The Forsaken Tower",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Forsaken Tower' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-grand-tree",
+    "name": "The Grand Tree",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Grand Tree' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-path-of-glouphrie",
+    "name": "The Path of Glouphrie",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Path of Glouphrie' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-queen-of-thieves",
+    "name": "The Queen of Thieves",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Queen of Thieves' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-ribbiting-tale-of-a-lily-pad-labour-dispute",
+    "name": "The Ribbiting Tale of a Lily Pad Labour Dispute",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Ribbiting Tale of a Lily Pad Labour Dispute' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "throne-of-miscellania",
+    "name": "Throne of Miscellania",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Throne of Miscellania' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "tower-of-life",
+    "name": "Tower of Life",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Tower of Life' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-tourist-trap",
+    "name": "The Tourist Trap",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Tourist Trap' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "tribal-totem",
+    "name": "Tribal Totem",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Tribal Totem' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "troll-romance",
+    "name": "Troll Romance",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Troll Romance' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "troll-stronghold",
+    "name": "Troll Stronghold",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Troll Stronghold' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "twilights-promise",
+    "name": "Twilight's Promise",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Twilight's Promise' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "underground-pass",
+    "name": "Underground Pass",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Underground Pass' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "wanted",
+    "name": "Wanted!",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Wanted!' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "watchtower",
+    "name": "Watchtower",
+    "difficulty": "Intermediate",
+    "length": "Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Watchtower' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "what-lies-below",
+    "name": "What Lies Below",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'What Lies Below' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "while-guthix-sleeps",
+    "name": "While Guthix Sleeps",
+    "difficulty": "Grandmaster",
+    "length": "Very Long",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'While Guthix Sleeps' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "witchs-house",
+    "name": "Witch's House",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Witch's House' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "zogre-flesh-eaters",
+    "name": "Zogre Flesh Eaters",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Zogre Flesh Eaters' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "at-first-light",
+    "name": "At First Light",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'At First Light' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "the-final-dawn",
+    "name": "The Final Dawn",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'The Final Dawn' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "shadows-of-custodia",
+    "name": "Shadows of Custodia",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Shadows of Custodia' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+    ]
+  },
+  {
+    "id": "scrambled",
+    "name": "Scrambled!",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "requirements": [
+      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+    ],
+    "steps": [
+      "Kezdd el a 'Scrambled!' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
+      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
+      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
     ]
   }
 ]
