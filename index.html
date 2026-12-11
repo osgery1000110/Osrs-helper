@@ -672,7 +672,50 @@
 </html>
 ,
                       
-                                                                                                                                                                                                                    }
+python3 - << 'EOF'
+with open("index.html", "r", encoding="utf-8") as f:
+    html = f.read()
+    
+    # Kiszedjük a 'bosses.json' és 'moneymaking.json' parancs-töredékeket, ha bárhol benne maradtak
+    markers = [
+        ("cat << 'EOF' > bosses.json", "EOF"),
+            ("cat << 'EOF' > moneymaking.json", "EOF"),
+                ("} ] EOF cat << 'EOF' > bosses.json", "EOF"),
+                ]
+                
+                for start_tok, end_tok in markers:
+                    while start_tok in html:
+                            s = html.find(start_tok)
+                                    e = html.find(end_tok, s + len(start_tok))
+                                            if e != -1:
+                                                        e += len(end_tok)
+                                                                    html = html[:s] + html[e:]
+                                                                            else:
+                                                                                        break
+                                                                                        
+                                                                                        # Biztonsági vágás arra az esetre, ha egy csonka '} ] EOF cat <<' rész maradt előtte
+                                                                                        frag = "cat << 'EOF' > bosses.json"
+                                                                                        while frag in html:
+                                                                                            s = html.find(frag)
+                                                                                                prev_brace = html.rfind("}", max(0, s - 30), s)
+                                                                                                    if prev_brace != -1:
+                                                                                                            s = prev_brace
+                                                                                                                e = html.find("EOF", s + len(frag))
+                                                                                                                    if e != -1:
+                                                                                                                            html = html[:s] + html[e + 3:]
+                                                                                                                                else:
+                                                                                                                                        break
+                                                                                                                                        
+                                                                                                                                        with open("index.html", "w", encoding="utf-8") as f:
+                                                                                                                                            f.write(html)
+                                                                                                                                            
+                                                                                                                                            print("Maradt-e 'bosses.json' parancs:", "cat << 'EOF' > bosses.json" in html)
+                                                                                                                                            print("Maradt-e 'moneymaking.json' parancs:", "cat << 'EOF' > moneymaking.json" in html)
+                                                                                                                                            EOF
+                                                                                                                                            
+                                                                                                                                            git add index.html && git commit -m "Remove leaked bosses command text from index.html" && git push
+                                                                                                                                            
+                                                                                                                                          }
                                                                                                                                                                                                                     ]
                                                                                                                                                                                                                     EOF
 
