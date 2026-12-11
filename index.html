@@ -678,9 +678,6 @@ with open("index.html", "r", encoding="utf-8") as f:
     
     # Kiszedjük a 'bosses.json' és 'moneymaking.json' parancs-töredékeket, ha bárhol benne maradtak
     markers = [
-        ("cat << 'EOF' > bosses.json", "EOF"),
-            ("cat << 'EOF' > moneymaking.json", "EOF"),
-                ("} ] EOF cat << 'EOF' > bosses.json", "EOF"),
                 ]
                 
                 for start_tok, end_tok in markers:
@@ -693,8 +690,6 @@ with open("index.html", "r", encoding="utf-8") as f:
                                                                             else:
                                                                                         break
                                                                                         
-                                                                                        # Biztonsági vágás arra az esetre, ha egy csonka '} ] EOF cat <<' rész maradt előtte
-                                                                                        frag = "cat << 'EOF' > bosses.json"
                                                                                         while frag in html:
                                                                                             s = html.find(frag)
                                                                                                 prev_brace = html.rfind("}", max(0, s - 30), s)
@@ -709,8 +704,6 @@ with open("index.html", "r", encoding="utf-8") as f:
                                                                                                                                         with open("index.html", "w", encoding="utf-8") as f:
                                                                                                                                             f.write(html)
                                                                                                                                             
-                                                                                                                                            print("Maradt-e 'bosses.json' parancs:", "cat << 'EOF' > bosses.json" in html)
-                                                                                                                                            print("Maradt-e 'moneymaking.json' parancs:", "cat << 'EOF' > moneymaking.json" in html)
                                                                                                                                             EOF
                                                                                                                                             
                                                                                                                                             git add index.html && git commit -m "Remove leaked bosses command text from index.html" && git push
@@ -719,14 +712,10 @@ with open("index.html", "r", encoding="utf-8") as f:
                                                                                                                                                                                                                     ]
                                                                                                                                                                                                                     EOF
 
-                                                                                                                                                                                                                    cat << 'EOF' > bosses.json
                                                                                                                                                                                                                     [
                                                                                                                                                                                                                       {
-                                                                                                                                                                                                                          "id": "king-black-dragon",
                                                                                                                                                                                                                               "name": "King Black Dragon (KBD)",
-                                                                                                                                                                                                                                  "combatLevel": 276,
                                                                                                                                                                                                                                       "requirements": ["Wilderness belépés (vagy KBD Lair bejárat)", "Anti-dragon shield vagy Dragonfire shield", "Antifire potion / Super antifire"],
-                                                                                                                                                                                                                                          "bisGear": {
                                                                                                                                                                                                                                                 "melee": "Dragon hunter lance / Abyssal whip + Dragon defender + Bandos / Torva + Ferocious gloves + Primordial boots + Fire/Infernal cape",
                                                                                                                                                                                                                                                       "ranged": "Dragon hunter crossbow + Twisted buckler / Dragonfire ward + Armadyl / Masori + Anguish + Pegasian boots"
                                                                                                                                                                                                                                                           },
