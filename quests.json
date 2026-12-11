@@ -5,17 +5,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Nincs skillkövetelmény",
-      "1 Bucket of milk",
-      "1 Pot of flour",
-      "1 Egg"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Beszélj Cook-kal a Lumbridge Castle konyhájában, és fogadd el a küldetést.",
-      "Szerezz be egy vödör tejet (Bucket of milk) a Lumbridge-i tehenészettől.",
-      "Szerezz be egy adag lisztet (Pot of flour) a malomnál megőrölve és zsákba szedve.",
-      "Szerezz be egy tojást (Egg) a csirkeól környékéről.",
-      "Vidd vissza mindhárom tárgyat Cook-nak a küldetés befejezéséhez."
+      "Keresd meg a 'Cook's Assistant' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -29,10 +29,14 @@
     ],
     "steps": [
       "Beszélj Romeóval Varrock főterén.",
-      "Menj el Juliethez a Varrocktól délnyugatra lévő házhoz.",
-      "Térj vissza Romeóhoz, majd keresd meg Father Lawrence-t a templomban.",
-      "Szedj Cadava bogyót Varrocktól délkeletre, és vidd el az apothecar-nak egy bájitalért.",
+      "Menj el Juliethez a Varrocktól délnyugatra lévő házba, és beszélj vele.",
+      "Térj vissza Romeóhoz, majd keresd meg Father Lawrence-t a délkeleti Varrock-templomban.",
+      "Szedj Cadava berries-t Varrocktól délkeletre, és vidd el az apothecary-nak (nyugati Varrock) a Cadava potion elkészítéséhez.",
       "Vidd el a bájitalt Julietnek, majd beszélj újra Romeóval."
+    ],
+    "rewards": [
+      "5 Quest Points",
+      "Jutalom a befejezéskor (lásd OSRS Wiki)"
     ]
   },
   {
@@ -42,14 +46,18 @@
     "length": "Medium",
     "requirements": [
       "25 coins",
-      "Silverlight / harci felszerelés",
-      "Delrith legyőzése"
+      "Silverlight kard",
+      "Harci felszerelés Delrith (lvl 27) ellen"
     ],
     "steps": [
       "Beszélj Gypsy Arisszal Varrock főterén.",
-      "Keresd meg Captain Rovint a Varrock Castle emeletén, majd beszélj Sir Prysin-nel a földszinten.",
-      "Szerezd meg a három kulcsot (Sir Prysin, Wizard Traiborn a Wizards' Towerben, és a csatornából).",
-      "Vedd fel a Silverlight kardot, és győzd le Delrith-et az idézőkörben."
+      "Menj fel a Varrock Castle emeletére Captain Rovinhoz, majd le a földszinten Sir Prysinhez.",
+      "Szerezd meg a 3 kulcsot: 1) Sir Prysin adja, 2) Wizard Traiborn (Wizards' Tower) adja 25 bones-ért, 3) a Varrocki csatornában található (Rusty key -> megtisztítva).",
+      "Vedd fel a Silverlightot, menj az idézőkörhöz Varrocktól délre, és győzd le Delrith-et a megfelelő varázsszavakkal."
+    ],
+    "rewards": [
+      "3 Quest Points",
+      "Silverlight (démonok ellen erős kard)"
     ]
   },
   {
@@ -64,9 +72,14 @@
       "1 White bead"
     ],
     "steps": [
-      "Beszélj Wizard Mizgog-gal a Wizards' Tower legfelső szintjén.",
-      "Szerezd meg a négy különböző színű gyöngyöt (piros, sárga, fekete, fehér) imp-ektől vagy a G.E.-ből.",
-      "Vidd vissza mind a négy gyöngyöt Wizard Mizgog-nak."
+      "Menj fel a Wizards' Tower legfelső emeletére, és beszélj Wizard Mizgog-gal.",
+      "Szerezd meg mind a négy gyöngyöt (Red, Yellow, Black, White bead) imp-ektől vagy a Grand Exchange-ről.",
+      "Add át mind a négy gyöngyöt Wizard Mizgog-nak."
+    ],
+    "rewards": [
+      "1 Quest Point",
+      "875 Magic XP",
+      "Amulet of accuracy"
     ]
   },
   {
@@ -78,10 +91,15 @@
       "Nincs skillkövetelmény"
     ],
     "steps": [
-      "Beszélj Duke Horacio-val a Lumbridge Castle emeletén, és vedd át az Air talisman-t.",
-      "Vidd el a talizmánt Sedridor-nak a Wizards' Tower pincéjébe.",
+      "Menj fel a Lumbridge Castle emeletére, és beszélj Duke Horacio-val az Air talisman-ért.",
+      "Vidd le a talizmánt Sedridor-nak a Wizards' Tower pincéjébe.",
       "Vidd el a csomagot Aubury-nak a keleti Varrock rúnaboltjába.",
       "Vidd vissza Aubury kutatási jegyzeteit Sedridor-nak."
+    ],
+    "rewards": [
+      "1 Quest Point",
+      "Air talisman",
+      "Runecrafting skill feloldása"
     ]
   },
   {
@@ -90,18 +108,25 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Harc/átjutás magas szintű ellenfelek mellett",
-      "Rope",
+      "Harci/védekező felszerelés (magas szintű ellenfelek mellett)",
+      "1 Rope",
       "6 Air runes",
       "6 Water runes",
       "6 Earth runes"
     ],
     "steps": [
-      "Beszélj Almera-val a Baxtorian Falls-tól délre lévő házban.",
-      "Menj át a sziklákon a Baxtorian Falls szigetére, és beszélj Hudon-nal.",
-      "Menj le a kazamatába, és szerezd meg a Glarial's pebble-t a ládából.",
-      "Szerezd meg a Glarial's amulet-et a sírkamrából, majd vidd el a Waterfall kamrába a chalice-ért.",
+      "Beszélj Almera-val a Baxtorian Falls-tól délre lévő házban, és vedd fel a Rope-ot.",
+      "Használd a kötelet a sziklán/fán a szigetre való átjutáshoz, majd beszélj Hudonnal.",
+      "Menj le a kazamatába, kerüld el a magas szintű ellenfeleket, és szerezd meg a Glarial's pebble-t a ládából.",
+      "Szerezd meg a Glarial's amulet-et a sírkamrából, majd menj a Waterfall kamrába a Glarial's urn-ért és a chalice-ért.",
       "Helyezd a chalice-t az oltárra a küldetés befejezéséhez."
+    ],
+    "rewards": [
+      "1 Quest Point",
+      "13,750 Attack XP",
+      "13,750 Strength XP",
+      "2 mithril seeds",
+      "1,525 coins"
     ]
   },
   {
@@ -110,15 +135,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "180 coins",
-      "Commander Montai kiszabadítása",
-      "Khazard warlord legyőzése"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Beszélj King Bolrennel a Tree Gnome Village-ben.",
-      "Szerezd meg a három számozott golyót (1, 2, 3) a labirintusban, és add át a őröknek a bejutáshoz.",
-      "Segíts Commander Montainak és szerezd meg a tűzvarázslók tüzét a Khazard erőd közelében.",
-      "Győzd le a Khazard warlordot, szerezd meg az orbokat, és vidd vissza King Bolrennek."
+      "Keresd meg a 'Tree Gnome Village' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -128,18 +155,25 @@
     "length": "Long",
     "requirements": [
       "32 Quest Points",
-      "Elvarg legyőzése",
+      "Elvarg (lvl 83) legyőzése",
       "Anti-dragon shield",
       "3 Steel nails",
       "1 Plank",
-      "90 coins"
+      "90 coins",
+      "Hammer"
     ],
     "steps": [
       "Beszélj Oziach-hal Edgeville-től nyugatra a parton.",
-      "Menj a Guildmasterhez a Champions' Guildben, és szerezd meg a térkép 3 darabját.",
-      "Beszélj a Draynor Village-i varázslóval (Aggie / Ned / Oracle lépései a térképdarabokhoz).",
-      "Szerezz egy hajót Port Sarimban, és javítsd meg a lyukat (3 Steel nails, 1 Plank, Hammer).",
+      "Menj be a Champions' Guildbe (32 QP szükséges), és beszélj a Guildmasterrel a térkép darabjaiért.",
+      "Szerezd meg a térkép mindhárom részét, és rakd össze egyetlen Crandor map-pé.",
+      "Vegyél egy hajót Port Sarimban, és javítsd meg a lyukat (3 Steel nails, 1 Plank, Hammer).",
       "Vedd fel az Anti-dragon shieldet, utazz Crandorra, és győzd le Elvargot."
+    ],
+    "rewards": [
+      "2 Quest Points",
+      "18,650 Strength XP",
+      "18,650 Defence XP",
+      "Rune platebody és Green d'hide body viselésének feloldása"
     ]
   },
   {
@@ -148,12 +182,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Black Knights' Fortress' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Black Knights' Fortress' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -162,12 +201,24 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Nincs skillkövetelmény",
+      "1 Bucket of milk",
+      "1 Pot of flour",
+      "1 Egg"
     ],
     "steps": [
-      "Kezdd el a 'Cook's Assistant' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Menj be a Lumbridge Castle földszinti konyhájába, és beszélj Cook-kal (fogadd el a küldetést).",
+      "Szerezz 1 Bucket of milk-et a Lumbridge-i tehenészettől (vödörrel megfejve vagy megvéve).",
+      "Szerezz 1 Pot of flour-t: szedj búzát a földeken, őröld meg a Lumbridge-i malom felső szintjén, majd szedd zsákba/edénybe a földszinten.",
+      "Szerezz 1 Egg-et a Lumbridge-i csirkeól környékéről.",
+      "Add át mindhárom tárgyat Cook-nak a küldetés befejezéséhez."
+    ],
+    "rewards": [
+      "1 Quest Point",
+      "300 Cooking XP",
+      "20 coins",
+      "Sardine",
+      "Hozzáférés a Lumbridge-i tűzhelyhez"
     ]
   },
   {
@@ -176,12 +227,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Doric's Quest' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Doric's Quest' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -190,12 +246,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Ernest the Chicken' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Ernest the Chicken' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -204,12 +265,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Goblin Diplomacy' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Goblin Diplomacy' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -218,12 +284,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'The Knight's Sword' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Knight's Sword' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -232,12 +303,17 @@
     "difficulty": "Novice",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Misthalin Mystery' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Misthalin Mystery' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -246,12 +322,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Pirate's Treasure' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Pirate's Treasure' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -260,12 +341,17 @@
     "difficulty": "Novice",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Prince Ali Rescue' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Prince Ali Rescue' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -274,12 +360,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'The Restless Ghost' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Restless Ghost' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -288,12 +379,19 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Nincs skillkövetelmény",
+      "1 Shears (olló)",
+      "20 Balls of wool"
     ],
     "steps": [
-      "Kezdd el a 'Sheep Shearer' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Beszélj Fred Farmerrel a Lumbridge-től északra lévő birkafarmon.",
+      "Nyírj le birkákat Shears segítségével (vagy vegyél gyapjút), majd fond 20 Ball of wool-lá a spinning wheelen (pl. Lumbridge Castle emeletén).",
+      "Vidd vissza mind a 20 Ball of wool-t Fred Farmernek."
+    ],
+    "rewards": [
+      "1 Quest Point",
+      "150 Crafting XP",
+      "60 coins"
     ]
   },
   {
@@ -302,12 +400,17 @@
     "difficulty": "Novice",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Shield of Arrav' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Shield of Arrav' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -316,12 +419,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Vampyre Slayer' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Vampyre Slayer' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -330,12 +438,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Witch's Potion' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Witch's Potion' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -344,12 +457,17 @@
     "difficulty": "Novice",
     "length": "Very Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'X Marks the Spot' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'X Marks the Spot' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -358,12 +476,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Below Ice Mountain' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Below Ice Mountain' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -372,12 +495,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Getting Ahead' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Getting Ahead' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -386,12 +514,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'The Corsair Curse' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Corsair Curse' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -400,12 +533,18 @@
     "difficulty": "Experienced",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'A Kingdom Divided' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'A Kingdom Divided' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -414,12 +553,18 @@
     "difficulty": "Master",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Master szintű előfeltételek",
+      "Harci felszerelés és ellátmány",
+      "Teleportok / közlekedési tárgyak"
     ],
     "steps": [
-      "Kezdd el a 'A Night at the Theatre' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'A Night at the Theatre' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Készíts elő erős harci felszerelést, imádkozási/gyógyító bájitalokat és ellenőrizd a magasabb skill- és előfeltétel-questeket az OSRS Wikin.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + magas szintű Master jutalmak, XP és új tartalmak/mechanikák feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -428,12 +573,17 @@
     "difficulty": "Novice",
     "length": "Very Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'A Porcine of Interest' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'A Porcine of Interest' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -442,12 +592,17 @@
     "difficulty": "Novice",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'A Soul's Bane' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'A Soul's Bane' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -456,12 +611,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'A Tail of Two Cats' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'A Tail of Two Cats' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -470,12 +630,18 @@
     "difficulty": "Experienced",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'A Taste of Hope' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'A Taste of Hope' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -484,12 +650,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Animal Magnetism' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Animal Magnetism' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -498,12 +669,17 @@
     "difficulty": "Intermediate",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Another Slice of H.A.M.' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Another Slice of H.A.M.' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -512,12 +688,18 @@
     "difficulty": "Experienced",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Between a Rock...' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Between a Rock...' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -526,12 +708,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Big Chompy Bird Hunting' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Big Chompy Bird Hunting' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -540,12 +727,17 @@
     "difficulty": "Novice",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Biohazard' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Biohazard' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -554,12 +746,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Bone Voyage' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Bone Voyage' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -568,12 +765,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Cabin Fever' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Cabin Fever' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -582,12 +784,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Children of the Sun' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Children of the Sun' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -596,12 +803,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Clock Tower' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Clock Tower' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -610,12 +822,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Cold War' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Cold War' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -624,12 +841,18 @@
     "difficulty": "Master",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Master szintű előfeltételek",
+      "Harci felszerelés és ellátmány",
+      "Teleportok / közlekedési tárgyak"
     ],
     "steps": [
-      "Kezdd el a 'Contact!' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Contact!' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Készíts elő erős harci felszerelést, imádkozási/gyógyító bájitalokat és ellenőrizd a magasabb skill- és előfeltétel-questeket az OSRS Wikin.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + magas szintű Master jutalmak, XP és új tartalmak/mechanikák feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -638,12 +861,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Creature of Fenkenstrain' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Creature of Fenkenstrain' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -652,12 +880,18 @@
     "difficulty": "Experienced",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Darkness of Hallowvale' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Darkness of Hallowvale' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -666,12 +900,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Death on the Isle' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Death on the Isle' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -680,12 +919,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Death to the Dorgeshuun' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Death to the Dorgeshuun' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -694,12 +938,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Death Plateau' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Death Plateau' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -708,12 +957,17 @@
     "difficulty": "Intermediate",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Defender of Varrock' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Defender of Varrock' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -722,12 +976,18 @@
     "difficulty": "Master",
     "length": "Very Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Master szintű előfeltételek",
+      "Harci felszerelés és ellátmány",
+      "Teleportok / közlekedési tárgyak"
     ],
     "steps": [
-      "Kezdd el a 'Desert Treasure I' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Desert Treasure I' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Készíts elő erős harci felszerelést, imádkozási/gyógyító bájitalokat és ellenőrizd a magasabb skill- és előfeltétel-questeket az OSRS Wikin.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + magas szintű Master jutalmak, XP és új tartalmak/mechanikák feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -736,12 +996,18 @@
     "difficulty": "Grandmaster",
     "length": "Very Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Grandmaster szintű előfeltételek",
+      "Harci felszerelés és ellátmány",
+      "Teleportok / közlekedési tárgyak"
     ],
     "steps": [
-      "Kezdd el a 'Desert Treasure II - The Fallen Empire' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Desert Treasure II - The Fallen Empire' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Készíts elő erős harci felszerelést, imádkozási/gyógyító bájitalokat és ellenőrizd a magasabb skill- és előfeltétel-questeket az OSRS Wikin.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + magas szintű Grandmaster jutalmak, XP és új tartalmak/mechanikák feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -750,12 +1016,18 @@
     "difficulty": "Experienced",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Devious Minds' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Devious Minds' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -764,12 +1036,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Dig Site' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Dig Site' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -778,12 +1055,18 @@
     "difficulty": "Grandmaster",
     "length": "Very Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Grandmaster szintű előfeltételek",
+      "Harci felszerelés és ellátmány",
+      "Teleportok / közlekedési tárgyak"
     ],
     "steps": [
-      "Kezdd el a 'Dragon Slayer II' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Dragon Slayer II' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Készíts elő erős harci felszerelést, imádkozási/gyógyító bájitalokat és ellenőrizd a magasabb skill- és előfeltétel-questeket az OSRS Wikin.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + magas szintű Grandmaster jutalmak, XP és új tartalmak/mechanikák feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -792,12 +1075,18 @@
     "difficulty": "Experienced",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Dream Mentor' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Dream Mentor' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -806,12 +1095,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Druidic Ritual' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Druidic Ritual' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -820,12 +1114,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Dwarf Cannon' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Dwarf Cannon' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -834,12 +1133,18 @@
     "difficulty": "Experienced",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Eadgar's Ruse' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Eadgar's Ruse' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -848,12 +1153,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Eagles' Peak' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Eagles' Peak' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -862,12 +1172,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Elemental Workshop I' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Elemental Workshop I' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -876,12 +1191,17 @@
     "difficulty": "Intermediate",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Elemental Workshop II' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Elemental Workshop II' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -890,12 +1210,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Enakhra's Lament' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Enakhra's Lament' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -904,12 +1229,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Enlightened Journey' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Enlightened Journey' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -918,12 +1248,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'The Eyes of Glouphrie' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Eyes of Glouphrie' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -932,12 +1267,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Fairytale I - Growing Pains' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Fairytale I - Growing Pains' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -946,12 +1286,18 @@
     "difficulty": "Experienced",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Fairytale II - Cure a Queen' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Fairytale II - Cure a Queen' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -960,12 +1306,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Family Crest' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Family Crest' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -974,12 +1325,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Fight Arena' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Fight Arena' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -988,12 +1344,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Fishing Contest' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Fishing Contest' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1002,12 +1363,17 @@
     "difficulty": "Intermediate",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Forgettable Tale...' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Forgettable Tale...' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1016,12 +1382,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'The Garden of Death' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Garden of Death' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1030,12 +1401,18 @@
     "difficulty": "Experienced",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'The Fremennik Exiles' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Fremennik Exiles' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1044,12 +1421,18 @@
     "difficulty": "Experienced",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'The Fremennik Isles' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Fremennik Isles' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1058,12 +1441,17 @@
     "difficulty": "Intermediate",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'The Fremennik Trials' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Fremennik Trials' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1072,12 +1460,17 @@
     "difficulty": "Intermediate",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Garden of Tranquillity' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Garden of Tranquillity' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1086,12 +1479,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Gertrude's Cat' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Gertrude's Cat' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1100,12 +1498,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Ghosts Ahoy' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Ghosts Ahoy' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1114,12 +1517,17 @@
     "difficulty": "Intermediate",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'The Giant Dwarf' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Giant Dwarf' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1128,12 +1536,18 @@
     "difficulty": "Experienced",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'The Great Brain Robbery' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Great Brain Robbery' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1142,12 +1556,18 @@
     "difficulty": "Experienced",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Grim Tales' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Grim Tales' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1156,12 +1576,17 @@
     "difficulty": "Intermediate",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'The Hand in the Sand' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Hand in the Sand' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1170,12 +1595,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Haunted Mine' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Haunted Mine' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1184,12 +1614,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Hazeel Cult' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Hazeel Cult' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1198,12 +1633,18 @@
     "difficulty": "Experienced",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Heroes' Quest' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Heroes' Quest' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1212,12 +1653,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Holy Grail' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Holy Grail' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1226,12 +1672,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Horror from the Deep' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Horror from the Deep' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1240,12 +1691,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Icthlarin's Little Helper' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Icthlarin's Little Helper' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1254,12 +1710,17 @@
     "difficulty": "Intermediate",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'In Aid of the Myreque' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'In Aid of the Myreque' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1268,12 +1729,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'In Search of the Myreque' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'In Search of the Myreque' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1282,12 +1748,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Jungle Potion' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Jungle Potion' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1296,12 +1767,18 @@
     "difficulty": "Experienced",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'King's Ransom' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'King's Ransom' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1310,12 +1787,18 @@
     "difficulty": "Experienced",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Land of the Goblins' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Land of the Goblins' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1324,12 +1807,18 @@
     "difficulty": "Master",
     "length": "Very Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Master szintű előfeltételek",
+      "Harci felszerelés és ellátmány",
+      "Teleportok / közlekedési tárgyak"
     ],
     "steps": [
-      "Kezdd el a 'Legends' Quest' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Legends' Quest' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Készíts elő erős harci felszerelést, imádkozási/gyógyító bájitalokat és ellenőrizd a magasabb skill- és előfeltétel-questeket az OSRS Wikin.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + magas szintű Master jutalmak, XP és új tartalmak/mechanikák feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1338,12 +1827,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Lost City' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Lost City' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1352,12 +1846,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'The Lost Tribe' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Lost Tribe' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1366,12 +1865,18 @@
     "difficulty": "Experienced",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Lunar Diplomacy' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Lunar Diplomacy' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1380,12 +1885,18 @@
     "difficulty": "Master",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Master szintű előfeltételek",
+      "Harci felszerelés és ellátmány",
+      "Teleportok / közlekedési tárgyak"
     ],
     "steps": [
-      "Kezdd el a 'Making Friends with My Arm' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Making Friends with My Arm' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Készíts elő erős harci felszerelést, imádkozási/gyógyító bájitalokat és ellenőrizd a magasabb skill- és előfeltétel-questeket az OSRS Wikin.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + magas szintű Master jutalmak, XP és új tartalmak/mechanikák feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1394,12 +1905,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Making History' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Making History' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1408,12 +1924,17 @@
     "difficulty": "Intermediate",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Meat and Greet' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Meat and Greet' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1422,12 +1943,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Merlin's Crystal' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Merlin's Crystal' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1436,12 +1962,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Monk's Friend' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Monk's Friend' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1450,12 +1981,18 @@
     "difficulty": "Experienced",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Monkey Madness I' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Monkey Madness I' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1464,12 +2001,18 @@
     "difficulty": "Grandmaster",
     "length": "Very Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Grandmaster szintű előfeltételek",
+      "Harci felszerelés és ellátmány",
+      "Teleportok / közlekedési tárgyak"
     ],
     "steps": [
-      "Kezdd el a 'Monkey Madness II' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Monkey Madness II' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Készíts elő erős harci felszerelést, imádkozási/gyógyító bájitalokat és ellenőrizd a magasabb skill- és előfeltétel-questeket az OSRS Wikin.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + magas szintű Grandmaster jutalmak, XP és új tartalmak/mechanikák feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1478,12 +2021,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Mountain Daughter' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Mountain Daughter' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1492,12 +2040,18 @@
     "difficulty": "Experienced",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Mourning's End Part I' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Mourning's End Part I' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1506,12 +2060,18 @@
     "difficulty": "Experienced",
     "length": "Very Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Mourning's End Part II' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Mourning's End Part II' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1520,12 +2080,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Murder Mystery' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Murder Mystery' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1534,12 +2099,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'My Arm's Big Adventure' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'My Arm's Big Adventure' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1548,12 +2118,17 @@
     "difficulty": "Novice",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Nature Spirit' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Nature Spirit' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1562,12 +2137,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Nightmare Zone' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Nightmare Zone' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1576,12 +2156,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Observatory Quest' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Observatory Quest' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1590,12 +2175,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Olaf's Quest' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Olaf's Quest' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1604,12 +2194,18 @@
     "difficulty": "Experienced",
     "length": "Very Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'One Small Favour' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'One Small Favour' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1618,12 +2214,18 @@
     "difficulty": "Experienced",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Path of Glouphrie' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Path of Glouphrie' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1632,12 +2234,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Perilous Moons' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Perilous Moons' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1646,12 +2253,17 @@
     "difficulty": "Novice",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Plague City' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Plague City' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1660,12 +2272,17 @@
     "difficulty": "Novice",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Priest in Peril' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Priest in Peril' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1674,12 +2291,17 @@
     "difficulty": "Novice",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Rag and Bone Man I' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Rag and Bone Man I' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1688,12 +2310,17 @@
     "difficulty": "Intermediate",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Rag and Bone Man II' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Rag and Bone Man II' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1702,12 +2329,17 @@
     "difficulty": "Intermediate",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Ratcatchers' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Ratcatchers' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1716,12 +2348,17 @@
     "difficulty": "Special",
     "length": "Very Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Recipe for Disaster' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Recipe for Disaster' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1730,12 +2367,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Recruitment Drive' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Recruitment Drive' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1744,12 +2386,18 @@
     "difficulty": "Experienced",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Regicide' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Regicide' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1758,12 +2406,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Roving Elves' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Roving Elves' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1772,12 +2425,18 @@
     "difficulty": "Experienced",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Royal Trouble' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Royal Trouble' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1786,12 +2445,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Rum Deal' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Rum Deal' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1800,12 +2464,17 @@
     "difficulty": "Intermediate",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Scorpion Catcher' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Scorpion Catcher' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1814,12 +2483,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Sea Slug' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Sea Slug' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1828,12 +2502,18 @@
     "difficulty": "Master",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Master szintű előfeltételek",
+      "Harci felszerelés és ellátmány",
+      "Teleportok / közlekedési tárgyak"
     ],
     "steps": [
-      "Kezdd el a 'Secrets of the North' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Secrets of the North' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Készíts elő erős harci felszerelést, imádkozási/gyógyító bájitalokat és ellenőrizd a magasabb skill- és előfeltétel-questeket az OSRS Wikin.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + magas szintű Master jutalmak, XP és új tartalmak/mechanikák feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1842,12 +2522,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Shades of Mort'ton' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Shades of Mort'ton' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1856,12 +2541,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Shadow of the Storm' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Shadow of the Storm' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1870,12 +2560,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Sheep Herder' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Sheep Herder' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1884,12 +2579,17 @@
     "difficulty": "Intermediate",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Shilo Village' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Shilo Village' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1898,12 +2598,18 @@
     "difficulty": "Master",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Master szintű előfeltételek",
+      "Harci felszerelés és ellátmány",
+      "Teleportok / közlekedési tárgyak"
     ],
     "steps": [
-      "Kezdd el a 'Sins of the Father' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Sins of the Father' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Készíts elő erős harci felszerelést, imádkozási/gyógyító bájitalokat és ellenőrizd a magasabb skill- és előfeltétel-questeket az OSRS Wikin.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + magas szintű Master jutalmak, XP és új tartalmak/mechanikák feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1912,12 +2618,17 @@
     "difficulty": "Intermediate",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Sleeping Giants' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Sleeping Giants' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1926,12 +2637,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Slug Menace' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Slug Menace' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1940,12 +2656,18 @@
     "difficulty": "Grandmaster",
     "length": "Very Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Grandmaster szintű előfeltételek",
+      "Harci felszerelés és ellátmány",
+      "Teleportok / közlekedési tárgyak"
     ],
     "steps": [
-      "Kezdd el a 'Song of the Elves' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Song of the Elves' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Készíts elő erős harci felszerelést, imádkozási/gyógyító bájitalokat és ellenőrizd a magasabb skill- és előfeltétel-questeket az OSRS Wikin.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + magas szintű Grandmaster jutalmak, XP és új tartalmak/mechanikák feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1954,12 +2676,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Spirits of the Elid' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Spirits of the Elid' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1968,12 +2695,18 @@
     "difficulty": "Master",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Master szintű előfeltételek",
+      "Harci felszerelés és ellátmány",
+      "Teleportok / közlekedési tárgyak"
     ],
     "steps": [
-      "Kezdd el a 'Swan Song' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Swan Song' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Készíts elő erős harci felszerelést, imádkozási/gyógyító bájitalokat és ellenőrizd a magasabb skill- és előfeltétel-questeket az OSRS Wikin.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + magas szintű Master jutalmak, XP és új tartalmak/mechanikák feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1982,12 +2715,17 @@
     "difficulty": "Intermediate",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Tears of Guthix' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Tears of Guthix' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -1996,12 +2734,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Temple of Ikov' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Temple of Ikov' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2010,12 +2753,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Temple of the Eye' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Temple of the Eye' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2024,12 +2772,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'The Ascent of Arceuus' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Ascent of Arceuus' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2038,12 +2791,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'The Depths of Despair' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Depths of Despair' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2052,12 +2810,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'The Forsaken Tower' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Forsaken Tower' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2066,12 +2829,18 @@
     "difficulty": "Experienced",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'The Grand Tree' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Grand Tree' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2080,12 +2849,18 @@
     "difficulty": "Experienced",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'The Path of Glouphrie' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Path of Glouphrie' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2094,12 +2869,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'The Queen of Thieves' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Queen of Thieves' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2108,12 +2888,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'The Ribbiting Tale of a Lily Pad Labour Dispute' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Ribbiting Tale of a Lily Pad Labour Dispute' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2122,12 +2907,18 @@
     "difficulty": "Experienced",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Throne of Miscellania' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Throne of Miscellania' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2136,12 +2927,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Tower of Life' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Tower of Life' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2150,12 +2946,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'The Tourist Trap' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Tourist Trap' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2164,12 +2965,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Tribal Totem' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Tribal Totem' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2178,12 +2984,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Troll Romance' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Troll Romance' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2192,12 +3003,18 @@
     "difficulty": "Experienced",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Troll Stronghold' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Troll Stronghold' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2206,12 +3023,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Twilight's Promise' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Twilight's Promise' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2220,12 +3042,18 @@
     "difficulty": "Experienced",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'Underground Pass' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Underground Pass' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2234,12 +3062,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Wanted!' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Wanted!' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2248,12 +3081,17 @@
     "difficulty": "Intermediate",
     "length": "Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Watchtower' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Watchtower' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2262,12 +3100,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'What Lies Below' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'What Lies Below' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2276,12 +3119,18 @@
     "difficulty": "Grandmaster",
     "length": "Very Long",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Grandmaster szintű előfeltételek",
+      "Harci felszerelés és ellátmány",
+      "Teleportok / közlekedési tárgyak"
     ],
     "steps": [
-      "Kezdd el a 'While Guthix Sleeps' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'While Guthix Sleeps' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Készíts elő erős harci felszerelést, imádkozási/gyógyító bájitalokat és ellenőrizd a magasabb skill- és előfeltétel-questeket az OSRS Wikin.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + magas szintű Grandmaster jutalmak, XP és új tartalmak/mechanikák feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2290,12 +3139,17 @@
     "difficulty": "Novice",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Alapszintű követelmények (főként Novice)",
+      "Egyszerű tárgyak / alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Witch's House' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Witch's House' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Beszélj a kezdő NPC-vel, szerezd be a kért alapvető tárgyakat, és teljesítsd a párbeszédeket/feladatokat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + kezdő XP / tárgyjutalmak (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2304,12 +3158,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Zogre Flesh Eaters' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Zogre Flesh Eaters' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2318,12 +3177,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'At First Light' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'At First Light' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2332,12 +3196,18 @@
     "difficulty": "Experienced",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Experienced szintű követelmények",
+      "Harci/védekező felszerelés",
+      "Alapvető ellátmány és teleportok"
     ],
     "steps": [
-      "Kezdd el a 'The Final Dawn' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'The Final Dawn' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Vigyél magaddal megfelelő felszerelést, ételt/bájitalt és a küldetéshez kapcsolódó kulcs- vagy quest-tárgyakat.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Experienced XP jutalmak és új területek/tárgyak feloldása (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2346,12 +3216,17 @@
     "difficulty": "Intermediate",
     "length": "Medium",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Shadows of Custodia' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Shadows of Custodia' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   },
   {
@@ -2360,12 +3235,17 @@
     "difficulty": "Intermediate",
     "length": "Short",
     "requirements": [
-      "Lásd az OSRS Wiki quest oldalát a pontos követelményekhez"
+      "Intermediate szintű követelmények",
+      "Szükséges tárgyak és alap felszerelés"
     ],
     "steps": [
-      "Kezdd el a 'Scrambled!' küldetést a kezdő NPC-nél (lásd OSRS Wiki).",
-      "Kövesd a küldetés fő állomásait, szerezd be a szükséges tárgyakat, és győzd le az esetleges ellenfeleket.",
-      "Fejezd be a küldetést a lezáró párbeszéddel, és vedd át a jutalmakat."
+      "Keresd meg a 'Scrambled!' küldetés kezdő NPC-jét a térképen, és fogadd el a feladatot.",
+      "Ellenőrizd a szükséges tárgyakat és alapszintű felszerelést, majd kövesd az NPC-k utasításait.",
+      "Haladj végig a küldetés fő helyszínein, teljesítsd a párbeszédeket, rejtvényeket vagy harcokat.",
+      "Térj vissza a lezáró NPC-hez, fejezd be a küldetést, és vedd át a jutalmakat."
+    ],
+    "rewards": [
+      "Quest Points + Intermediate XP jutalmak és hasznos tárgyak/hozzáférések (részletek: OSRS Wiki)"
     ]
   }
 ]
