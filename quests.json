@@ -1,4 +1,4 @@
- [
+[
   {
     "id": "cook-assistant",
     "name": "Cook's Assistant",
@@ -25,6 +25,71 @@
       "Térj vissza Romeóhoz, majd keresd meg Father Lawrence-t a templomban.",
       "Szedj Cadava bogyót Varrocktól délkeletre, és vidd el az apothecar-nak egy bájitalért.",
       "Vidd el a bájitalt Julietnek, majd beszélj újra Romeóval."
+    ]
+  },
+  {
+    "id": "demon-slayer",
+    "name": "Demon Slayer",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "requirements": ["25 coins", "Silverlight / harci felszerelés", "Delrith legyőzése"],
+    "steps": [
+      "Beszélj Gypsy Arisszal Varrock főterén.",
+      "Keresd meg Captain Rovint a Varrock Castle emeletén, majd beszélj Sir Prysin-nel a földszinten.",
+      "Szerezd meg a három kulcsot (Sir Prysin, Wizard Traiborn a Wizards' Towerben, és a csatornából).",
+      "Vedd fel a Silverlight kardot, és győzd le Delrith-et az idézőkörben."
+    ]
+  },
+  {
+    "id": "imp-catcher",
+    "name": "Imp Catcher",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": ["1 Red bead", "1 Yellow bead", "1 Black bead", "1 White bead"],
+    "steps": [
+      "Beszélj Wizard Mizgog-gal a Wizards' Tower legfelső szintjén.",
+      "Szerezd meg a négy különböző színű gyöngyöt (piros, sárga, fekete, fehér) imp-ektől vagy a G.E.-ből.",
+      "Vidd vissza mind a négy gyöngyöt Wizard Mizgog-nak."
+    ]
+  },
+  {
+    "id": "rune-mysteries",
+    "name": "Rune Mysteries",
+    "difficulty": "Novice",
+    "length": "Short",
+    "requirements": ["Nincs skillkövetelmény"],
+    "steps": [
+      "Beszélj Duke Horacio-val a Lumbridge Castle emeletén, és vedd át az Air talisman-t.",
+      "Vidd el a talizmánt Sedridor-nak a Wizards' Tower pincéjébe.",
+      "Vidd el a csomagot Aubury-nak a keleti Varrock rúnaboltjába.",
+      "Vidd vissza Aubury kutatási jegyzeteit Sedridor-nak."
+    ]
+  },
+  {
+    "id": "waterfall-quest",
+    "name": "Waterfall Quest",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": ["Harc/átjutás magas szintű ellenfelek mellett", "Rope", "6 Air runes", "6 Water runes", "6 Earth runes"],
+    "steps": [
+      "Beszélj Almera-val a Baxtorian Falls-tól délre lévő házban.",
+      "Menj át a sziklákon a Baxtorian Falls szigetére, és beszélj Hudon-nal.",
+      "Menj le a kazamatába, és szerezd meg a Glarial's pebble-t a ládából.",
+      "Szerezd meg a Glarial's amulet-et a sírkamrából, majd vidd el a Waterfall kamrába a chalice-ért.",
+      "Helyezd a chalice-t az oltárra a küldetés befejezéséhez."
+    ]
+  },
+  {
+    "id": "tree-gnome-village",
+    "name": "Tree Gnome Village",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "requirements": ["180 coins", "Commander Montai kiszabadítása", "Khazard warlord legyőzése"],
+    "steps": [
+      "Beszélj King Bolrennel a Tree Gnome Village-ben.",
+      "Szerezd meg a három számozott golyót (1, 2, 3) a labirintusban, és add át a őröknek a bejutáshoz.",
+      "Segíts Commander Montainak és szerezd meg a tűzvarázslók tüzét a Khazard erőd közelében.",
+      "Győzd le a Khazard warlordot, szerezd meg az orbokat, és vidd vissza King Bolrennek."
     ]
   },
   {
