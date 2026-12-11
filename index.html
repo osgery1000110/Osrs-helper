@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OSRS Helper</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#3e3529">
+  <style>
+    body {
+      background-color: #2b2319;
+      color: #ff981f;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      padding-bottom: 70px;
+    }
+    header {
+      background-color: #3e3529;
+      padding: 15px;
+      text-align: center;
+      border-bottom: 3px solid #5c4e3c;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.4rem;
+      text-shadow: 2px 2px #000;
+    }
+    .container {
+      padding: 15px;
+      max-width: 600px;
+      margin: auto;
+    }
+    input[type="text"] {
+      width: 100%;
+      padding: 12px;
+      font-size: 1rem;
+      background-color: #1e1811;
+      border: 2px solid #5c4e3c;
+      color: #ffff00;
+      border-radius: 5px;
+      box-sizing: border-box;
+      margin-bottom: 15px;
+    }
+    .card {
+      background-color: #3e3529;
+      border: 2px solid #5c4e3c;
+      border-radius: 6px;
+      padding: 12px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .item-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .item-info img {
+      width: 36px;
+      height: 36px;
+      object-fit: contain;
+    }
+    .item-name {
+      font-weight: bold;
+      color: #ffff00;
+      font-size: 1.05rem;
+    }
+    .item-prices {
+      text-align: right;
+      font-size: 0.9rem;
+    }
+    .buy-price { color: #00ff00; }
+    .sell-price { color: #ff5555; }
+    .status {
+      text-align: center;
+      color: #c0b090;
+      font-style: italic;
+    }
+    nav {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background-color: #3e3529;
+      border-top: 3px solid #5c4e3c;
+      display: flex;
+      justify-content: space-around;
+      padding: 10px 0;
+    }
+    nav button {
+      background: none;
+      border: none;
+      color: #ff981f;
+      font-weight: bold;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    nav button.active {
+      color: #ffff00;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>⚔️ OSRS Helper</h1>
+  </header>
+
+  <div class="container" id="ge-section">
+    <input type="text" id="searchInput" placeholder="Keresés a G.E.-ben (pl. Abyssal whip, Shark)..." disabled>
+    <div id="status" class="status">Tárgyak betöltése a Wikiből...</div>
+    <div id="results"></div>
+  </div>
+
+  <div class="container" id="quests-section" style="display:none;">
+    <h2>📜 Quest Guide-ok</h2>
+    <p style="color:#c0b090;">A következő lépésben ide építjük be a küldetéseket!</p>
+  </div>
+
+  <div class="container" id="skills-section" style="display:none;">
+    <h2>🪓 Skill Training</h2>
+    <p style="color:#c0b090;">A következő lépésben ide kerülnek a fejlődési módszerek!</p>
+  </div>
+
+  <nav>
+    <button class="active" onclick="showTab('ge', this)">💰 G.E. Árak</button>
+    <button onclick="showTab('quests', this)">📜 Questek</button>
+    <button onclick="showTab('skills', this)">🪓 Skillek</button>
+  </nav>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js');
+    }
+
+    function showTab(tabName, btn) {
+      document.getElementById('ge-section').style.display = tabName === 'ge' ? 'block' : 'none';
+      document.getElementById('quests-section').style.display = tabName === 'quests' ? 'block' : 'none';
+      document.getElementById('skills-section').style.display = tabName === 'skills' ? 'block' : 'none';
+      
+      document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    let allItems = [];
+    let latestPrices = {};
+
+    const fetchOptions = {
+      headers: {
+        'User-Agent': 'OSRSHelperApp - BeginnerProject'
+      }
+    };
+
+    async function loadOSRSData() {
+      try {
+        const [mapRes, priceRes] = await Promise.all([
+          fetch('https://prices.runescape.wiki/api/v1/osrs/mapping', fetchOptions),
+          fetch('https://prices.runescape.wiki/api/v1/osrs/latest', fetchOptions)
+        ]);
+
+        allItems = await mapRes.json();
+        const priceData = await priceRes.json();
+        latestPrices = priceData.data;
+
+        document.getElementById('status').innerText = 'Írj be egy tárgynevet a kereséshez!';
+        document.getElementById('searchInput').disabled = false;
+      } catch (error) {
+        document.getElementById('status').innerText = 'Hiba történt az adatok betöltésekor.';
+      }
+    }
+
+    document.getElementById('searchInput').addEventListener('input', function(e) {
+      const query = e.target.value.toLowerCase().trim();
+      const resultsDiv = document.getElementById('results');
+      resultsDiv.innerHTML = '';
+
+      if (query.length < 2) {
+        document.getElementById('status').innerText = 'Írj be legalább 2 betűt...';
+        return;
+      }
+
+      document.getElementById('status').innerText = '';
+      
+      const matches = allItems
+        .filter(item => item.name.toLowerCase().includes(query))
+        .slice(0, 20);
+
+      if (matches.length === 0) {
+        document.getElementById('status').innerText = 'Nincs ilyen tárgy.';
+        return;
+      }
+
+      matches.forEach(item => {
+        const priceInfo = latestPrices[item.id] || {};
+        const high = priceInfo.high ? priceInfo.high.toLocaleString() + ' gp' : 'Nincs adat';
+        const low = priceInfo.low ? priceInfo.low.toLocaleString() + ' gp' : 'Nincs adat';
+        const iconName = item.icon.replace(/ /g, '_');
+        const iconUrl = `https://oldschool.runescape.wiki/images/${iconName}`;
+
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="item-info">
+            <img src="${iconUrl}" alt="${item.name}" onerror="this.style.display='none'">
+            <div>
+              <div class="item-name">${item.name}</div>
+              <div style="font-size:0.8rem; color:#c0b090;">Limit: ${item.limit || '?'}</div>
+            </div>
+          </div>
+          <div class="item-prices">
+            <div class="buy-price">Vétel: ${high}</div>
+            <div class="sell-price">Eladás: ${low}</div>
+          </div>
+        `;
+        resultsDiv.appendChild(card);
+      });
+    });
+
+    loadOSRSData();
+  </script>
+</body>
+</html>

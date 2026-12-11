@@ -1,0 +1,15 @@
+{
+  "name": "OSRS Helper",
+  "short_name": "OSRS Helper",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#2b2319",
+  "theme_color": "#3e3529",
+  "icons": [
+    {
+      "src": "https://oldschool.runescape.wiki/images/Old_School_RuneScape_logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
